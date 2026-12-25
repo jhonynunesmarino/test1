@@ -1,0 +1,539 @@
+[
+ {
+  "id": "vida-m",
+  "nome": "Poção de Vida Média",
+  "profissao": "alquimista",
+  "nivelProf": 1,
+  "nivelMin": 1,
+  "moedas": 20,
+  "ingredientes": {
+   "erva-curativa": 3,
+   "frasco-vazio": 1
+  },
+  "resultado": {
+   "item": "pocao-vida-m",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "vida-g",
+  "nome": "Poção de Vida Grande",
+  "profissao": "alquimista",
+  "nivelProf": 1,
+  "nivelMin": 8,
+  "moedas": 60,
+  "ingredientes": {
+   "erva-curativa": 6,
+   "frasco-vazio": 1,
+   "gosma": 2
+  },
+  "resultado": {
+   "item": "pocao-vida-g",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "mana-m",
+  "nome": "Poção de Mana Média",
+  "profissao": "alquimista",
+  "nivelProf": 1,
+  "nivelMin": 1,
+  "moedas": 25,
+  "ingredientes": {
+   "flor-mana": 3,
+   "frasco-vazio": 1
+  },
+  "resultado": {
+   "item": "pocao-mana-m",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "mana-g",
+  "nome": "Poção de Mana Grande",
+  "profissao": "alquimista",
+  "nivelProf": 2,
+  "nivelMin": 12,
+  "moedas": 70,
+  "ingredientes": {
+   "flor-mana": 6,
+   "frasco-vazio": 1,
+   "asa-morcego": 2
+  },
+  "resultado": {
+   "item": "pocao-mana-g",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "forca",
+  "nome": "Poção de Força",
+  "profissao": "alquimista",
+  "nivelProf": 2,
+  "nivelMin": 8,
+  "moedas": 60,
+  "ingredientes": {
+   "erva-curativa": 2,
+   "flor-mana": 2,
+   "frasco-vazio": 1,
+   "osso": 1
+  },
+  "resultado": {
+   "item": "pocao-forca",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "sombra",
+  "nome": "Poção da Sombra",
+  "profissao": "alquimista",
+  "nivelProf": 3,
+  "nivelMin": 12,
+  "moedas": 120,
+  "ingredientes": {
+   "flor-mana": 3,
+   "veneno": 2,
+   "frasco-vazio": 1,
+   "asa-morcego": 2
+  },
+  "resultado": {
+   "item": "pocao-sombra",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "elixir-vida",
+  "nome": "Elixir de Vida Total",
+  "profissao": "alquimista",
+  "nivelProf": 3,
+  "nivelMin": 10,
+  "moedas": 150,
+  "ingredientes": {
+   "erva-curativa": 10,
+   "cristal-bruto": 1,
+   "frasco-vazio": 1
+  },
+  "resultado": {
+   "item": "elixir-vida",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "pedra-m",
+  "nome": "Pedra de Aprimoramento Média",
+  "profissao": "ferreiro",
+  "nivelProf": 1,
+  "nivelMin": 15,
+  "moedas": 200,
+  "ingredientes": {
+   "pedra-aprimoramento-p": 3
+  },
+  "resultado": {
+   "item": "pedra-aprimoramento-m",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "pedra-g",
+  "nome": "Pedra de Aprimoramento Grande",
+  "profissao": "ferreiro",
+  "nivelProf": 2,
+  "nivelMin": 28,
+  "moedas": 800,
+  "ingredientes": {
+   "pedra-aprimoramento-m": 3
+  },
+  "resultado": {
+   "item": "pedra-aprimoramento-g",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "adaga-viperina",
+  "nome": "Adaga da Víbora",
+  "profissao": "ferreiro",
+  "nivelProf": 2,
+  "nivelMin": 16,
+  "moedas": 400,
+  "ingredientes": {
+   "escama": 6,
+   "veneno": 4,
+   "minerio-ferro": 10
+  },
+  "resultado": {
+   "item": "adaga-viperina",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "arco-escamas",
+  "nome": "Arco de Escamas",
+  "profissao": "ferreiro",
+  "nivelProf": 3,
+  "nivelMin": 20,
+  "moedas": 700,
+  "ingredientes": {
+   "escama": 8,
+   "couro-curtido": 10,
+   "cristal-bruto": 2
+  },
+  "resultado": {
+   "item": "arco-escamas",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "espada-magma",
+  "nome": "Espada de Magma",
+  "profissao": "ferreiro",
+  "nivelProf": 3,
+  "nivelMin": 22,
+  "moedas": 900,
+  "ingredientes": {
+   "pedra-lava": 6,
+   "minerio-ferro": 15
+  },
+  "resultado": {
+   "item": "espada-magma",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "cajado-magma",
+  "nome": "Cajado de Magma",
+  "profissao": "ferreiro",
+  "nivelProf": 3,
+  "nivelMin": 22,
+  "moedas": 900,
+  "ingredientes": {
+   "pedra-lava": 6,
+   "cristal-bruto": 3,
+   "tecido-arcano": 8
+  },
+  "resultado": {
+   "item": "cajado-magma",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "couraca-dragao",
+  "nome": "Couraça de Escamas de Dragão",
+  "profissao": "ferreiro",
+  "nivelProf": 4,
+  "nivelMin": 34,
+  "moedas": 2500,
+  "ingredientes": {
+   "escama-dragao": 5,
+   "minerio-ferro": 20,
+   "couro-curtido": 10
+  },
+  "resultado": {
+   "item": "couraca-dragao",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "sorte",
+  "nome": "Poção da Sorte",
+  "profissao": "alquimista",
+  "nivelProf": 1,
+  "nivelMin": 5,
+  "moedas": 60,
+  "ingredientes": {
+   "erva-curativa": 3,
+   "flor-mana": 2,
+   "frasco-vazio": 1
+  },
+  "resultado": {
+   "item": "pocao-sorte",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "destreza",
+  "nome": "Poção de Destreza",
+  "profissao": "alquimista",
+  "nivelProf": 1,
+  "nivelMin": 6,
+  "moedas": 70,
+  "ingredientes": {
+   "erva-curativa": 3,
+   "asa-morcego": 2,
+   "frasco-vazio": 1
+  },
+  "resultado": {
+   "item": "pocao-destreza",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "protecao",
+  "nome": "Poção de Proteção",
+  "profissao": "alquimista",
+  "nivelProf": 1,
+  "nivelMin": 8,
+  "moedas": 80,
+  "ingredientes": {
+   "erva-curativa": 3,
+   "osso": 3,
+   "frasco-vazio": 1
+  },
+  "resultado": {
+   "item": "pocao-protecao",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "vigor",
+  "nome": "Poção de Vigor",
+  "profissao": "alquimista",
+  "nivelProf": 2,
+  "nivelMin": 12,
+  "moedas": 110,
+  "ingredientes": {
+   "erva-curativa": 4,
+   "gosma": 4,
+   "frasco-vazio": 1
+  },
+  "resultado": {
+   "item": "pocao-resistencia",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "res-elemental",
+  "nome": "Poção de Resistência Elemental",
+  "profissao": "alquimista",
+  "nivelProf": 2,
+  "nivelMin": 16,
+  "moedas": 170,
+  "ingredientes": {
+   "flor-mana": 5,
+   "veneno": 2,
+   "frasco-vazio": 1
+  },
+  "resultado": {
+   "item": "pocao-resistencia-elemental",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "fortuna",
+  "nome": "Poção da Fortuna",
+  "profissao": "alquimista",
+  "nivelProf": 2,
+  "nivelMin": 14,
+  "moedas": 190,
+  "ingredientes": {
+   "flor-mana": 4,
+   "cristal-bruto": 1,
+   "frasco-vazio": 1
+  },
+  "resultado": {
+   "item": "pocao-fortuna",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "agilidade-maior",
+  "nome": "Elixir de Agilidade",
+  "profissao": "alquimista",
+  "nivelProf": 3,
+  "nivelMin": 18,
+  "moedas": 280,
+  "ingredientes": {
+   "flor-mana": 5,
+   "asa-morcego": 4,
+   "veneno": 2,
+   "frasco-vazio": 1
+  },
+  "resultado": {
+   "item": "elixir-agilidade",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "precisao-mortal",
+  "nome": "Elixir de Precisão Mortal",
+  "profissao": "alquimista",
+  "nivelProf": 4,
+  "nivelMin": 24,
+  "moedas": 500,
+  "ingredientes": {
+   "flor-mana": 6,
+   "veneno": 4,
+   "cristal-bruto": 2,
+   "frasco-vazio": 1
+  },
+  "resultado": {
+   "item": "elixir-precisao-mortal",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "reflexos",
+  "nome": "Elixir de Reflexos",
+  "profissao": "alquimista",
+  "nivelProf": 4,
+  "nivelMin": 30,
+  "moedas": 900,
+  "ingredientes": {
+   "flor-mana": 8,
+   "areia-magica": 4,
+   "cristal-bruto": 2,
+   "frasco-vazio": 1
+  },
+  "resultado": {
+   "item": "elixir-reflexos",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "res-suprema",
+  "nome": "Elixir da Resistência Suprema",
+  "profissao": "alquimista",
+  "nivelProf": 5,
+  "nivelMin": 34,
+  "moedas": 1100,
+  "ingredientes": {
+   "flor-mana": 8,
+   "pedra-lava": 4,
+   "cristal-bruto": 2,
+   "frasco-vazio": 1
+  },
+  "resultado": {
+   "item": "elixir-resistencia-elemental",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "martelo-sagrado-forja",
+  "nome": "Martelo da Fé",
+  "profissao": "ferreiro",
+  "nivelProf": 2,
+  "nivelMin": 20,
+  "moedas": 550,
+  "ingredientes": {
+   "minerio-ferro": 12,
+   "cristal-bruto": 1
+  },
+  "resultado": {
+   "item": "martelo-sagrado-t4",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "katana-forja",
+  "nome": "Katana Carmesim",
+  "profissao": "ferreiro",
+  "nivelProf": 2,
+  "nivelMin": 20,
+  "moedas": 550,
+  "ingredientes": {
+   "minerio-ferro": 12,
+   "veneno": 3
+  },
+  "resultado": {
+   "item": "katana-t4",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "martelo-guerra-forja",
+  "nome": "Martelo Esmaga-Crânios",
+  "profissao": "ferreiro",
+  "nivelProf": 2,
+  "nivelMin": 20,
+  "moedas": 550,
+  "ingredientes": {
+   "minerio-ferro": 16,
+   "couro-curtido": 4
+  },
+  "resultado": {
+   "item": "martelo-guerra-t4",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "foice-forja",
+  "nome": "Foice Fúnebre",
+  "profissao": "ferreiro",
+  "nivelProf": 2,
+  "nivelMin": 20,
+  "moedas": 550,
+  "ingredientes": {
+   "minerio-ferro": 10,
+   "osso": 8,
+   "ectoplasma": 3
+  },
+  "resultado": {
+   "item": "foice-t4",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "grimorio-forja",
+  "nome": "Grimório Proibido",
+  "profissao": "ferreiro",
+  "nivelProf": 2,
+  "nivelMin": 20,
+  "moedas": 550,
+  "ingredientes": {
+   "tecido-arcano": 8,
+   "ectoplasma": 3
+  },
+  "resultado": {
+   "item": "grimorio-t4",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "lanca-arcana-forja",
+  "nome": "Lança Cintilante",
+  "profissao": "ferreiro",
+  "nivelProf": 2,
+  "nivelMin": 20,
+  "moedas": 550,
+  "ingredientes": {
+   "minerio-ferro": 12,
+   "tecido-arcano": 4
+  },
+  "resultado": {
+   "item": "lanca-arcana-t4",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "bastao-forja",
+  "nome": "Bastão de Ferro",
+  "profissao": "ferreiro",
+  "nivelProf": 2,
+  "nivelMin": 20,
+  "moedas": 550,
+  "ingredientes": {
+   "minerio-ferro": 8,
+   "couro-curtido": 8
+  },
+  "resultado": {
+   "item": "bastao-t4",
+   "qtd": 1
+  }
+ },
+ {
+  "id": "garras-forja",
+  "nome": "Garras de Urso",
+  "profissao": "ferreiro",
+  "nivelProf": 2,
+  "nivelMin": 20,
+  "moedas": 550,
+  "ingredientes": {
+   "pele-lobo": 10,
+   "couro-curtido": 6,
+   "osso": 4
+  },
+  "resultado": {
+   "item": "garras-t4",
+   "qtd": 1
+  }
+ }
+]

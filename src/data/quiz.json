@@ -1,0 +1,673 @@
+[
+ {
+  "pergunta": "Qual é a capital do Brasil?",
+  "opcoes": [
+   "Rio de Janeiro",
+   "Brasília",
+   "São Paulo",
+   "Salvador"
+  ],
+  "correta": 1,
+  "categoria": "Geografia"
+ },
+ {
+  "pergunta": "Quantos planetas existem no Sistema Solar?",
+  "opcoes": [
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "correta": 1,
+  "categoria": "Ciência"
+ },
+ {
+  "pergunta": "Quem pintou a Mona Lisa?",
+  "opcoes": [
+   "Michelangelo",
+   "Van Gogh",
+   "Leonardo da Vinci",
+   "Picasso"
+  ],
+  "correta": 2,
+  "categoria": "Arte"
+ },
+ {
+  "pergunta": "Qual é o maior oceano do mundo?",
+  "opcoes": [
+   "Atlântico",
+   "Índico",
+   "Ártico",
+   "Pacífico"
+  ],
+  "correta": 3,
+  "categoria": "Geografia"
+ },
+ {
+  "pergunta": "Quantos lados tem um hexágono?",
+  "opcoes": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "correta": 1,
+  "categoria": "Matemática"
+ },
+ {
+  "pergunta": "Qual é o maior animal terrestre?",
+  "opcoes": [
+   "Girafa",
+   "Elefante africano",
+   "Hipopótamo",
+   "Rinoceronte"
+  ],
+  "correta": 1,
+  "categoria": "Animais"
+ },
+ {
+  "pergunta": "Em que continente fica o Egito?",
+  "opcoes": [
+   "Ásia",
+   "Europa",
+   "África",
+   "Oceania"
+  ],
+  "correta": 2,
+  "categoria": "Geografia"
+ },
+ {
+  "pergunta": "Qual gás as plantas absorvem para a fotossíntese?",
+  "opcoes": [
+   "Oxigênio",
+   "Nitrogênio",
+   "Gás carbônico",
+   "Hélio"
+  ],
+  "correta": 2,
+  "categoria": "Ciência"
+ },
+ {
+  "pergunta": "Quanto é 12 x 12?",
+  "opcoes": [
+   "124",
+   "144",
+   "132",
+   "154"
+  ],
+  "correta": 1,
+  "categoria": "Matemática"
+ },
+ {
+  "pergunta": "Qual é o rio mais extenso do Brasil?",
+  "opcoes": [
+   "Rio São Francisco",
+   "Rio Paraná",
+   "Rio Amazonas",
+   "Rio Tocantins"
+  ],
+  "correta": 2,
+  "categoria": "Geografia"
+ },
+ {
+  "pergunta": "Quem escreveu 'Dom Casmurro'?",
+  "opcoes": [
+   "Machado de Assis",
+   "José de Alencar",
+   "Clarice Lispector",
+   "Monteiro Lobato"
+  ],
+  "correta": 0,
+  "categoria": "Literatura"
+ },
+ {
+  "pergunta": "Qual é o menor país do mundo?",
+  "opcoes": [
+   "Mônaco",
+   "Vaticano",
+   "San Marino",
+   "Malta"
+  ],
+  "correta": 1,
+  "categoria": "Geografia"
+ },
+ {
+  "pergunta": "Quantos jogadores um time de futebol tem em campo?",
+  "opcoes": [
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "correta": 2,
+  "categoria": "Esportes"
+ },
+ {
+  "pergunta": "Qual é o elemento químico com símbolo O?",
+  "opcoes": [
+   "Ouro",
+   "Oxigênio",
+   "Ósmio",
+   "Ozônio"
+  ],
+  "correta": 1,
+  "categoria": "Ciência"
+ },
+ {
+  "pergunta": "Em que ano o Brasil foi campeão do mundo pela primeira vez?",
+  "opcoes": [
+   "1950",
+   "1958",
+   "1962",
+   "1970"
+  ],
+  "correta": 1,
+  "categoria": "Esportes"
+ },
+ {
+  "pergunta": "Qual é o planeta conhecido como Planeta Vermelho?",
+  "opcoes": [
+   "Vênus",
+   "Júpiter",
+   "Marte",
+   "Mercúrio"
+  ],
+  "correta": 2,
+  "categoria": "Ciência"
+ },
+ {
+  "pergunta": "Quantos dias tem um ano bissexto?",
+  "opcoes": [
+   "364",
+   "365",
+   "366",
+   "367"
+  ],
+  "correta": 2,
+  "categoria": "Geral"
+ },
+ {
+  "pergunta": "Qual é a língua mais falada no mundo em número de falantes nativos?",
+  "opcoes": [
+   "Inglês",
+   "Espanhol",
+   "Mandarim",
+   "Hindi"
+  ],
+  "correta": 2,
+  "categoria": "Geral"
+ },
+ {
+  "pergunta": "Qual é o animal símbolo da Austrália?",
+  "opcoes": [
+   "Coala",
+   "Canguru",
+   "Ornitorrinco",
+   "Crocodilo"
+  ],
+  "correta": 1,
+  "categoria": "Animais"
+ },
+ {
+  "pergunta": "Quem descobriu o Brasil, segundo a história oficial?",
+  "opcoes": [
+   "Cristóvão Colombo",
+   "Pedro Álvares Cabral",
+   "Vasco da Gama",
+   "Américo Vespúcio"
+  ],
+  "correta": 1,
+  "categoria": "História"
+ },
+ {
+  "pergunta": "Qual é a fórmula química da água?",
+  "opcoes": [
+   "CO2",
+   "H2O",
+   "O2",
+   "NaCl"
+  ],
+  "correta": 1,
+  "categoria": "Ciência"
+ },
+ {
+  "pergunta": "Quantas cores tem o arco-íris?",
+  "opcoes": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "correta": 2,
+  "categoria": "Ciência"
+ },
+ {
+  "pergunta": "Qual instrumento tem teclas brancas e pretas?",
+  "opcoes": [
+   "Violão",
+   "Piano",
+   "Flauta",
+   "Bateria"
+  ],
+  "correta": 1,
+  "categoria": "Música"
+ },
+ {
+  "pergunta": "Qual é a capital da Argentina?",
+  "opcoes": [
+   "Santiago",
+   "Montevidéu",
+   "Buenos Aires",
+   "Lima"
+  ],
+  "correta": 2,
+  "categoria": "Geografia"
+ },
+ {
+  "pergunta": "Quem foi o primeiro homem a pisar na Lua?",
+  "opcoes": [
+   "Buzz Aldrin",
+   "Neil Armstrong",
+   "Yuri Gagarin",
+   "Michael Collins"
+  ],
+  "correta": 1,
+  "categoria": "História"
+ },
+ {
+  "pergunta": "Quanto é a raiz quadrada de 81?",
+  "opcoes": [
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "correta": 2,
+  "categoria": "Matemática"
+ },
+ {
+  "pergunta": "Qual é o maior deserto quente do mundo?",
+  "opcoes": [
+   "Gobi",
+   "Saara",
+   "Atacama",
+   "Kalahari"
+  ],
+  "correta": 1,
+  "categoria": "Geografia"
+ },
+ {
+  "pergunta": "Qual é o esporte do Pelé?",
+  "opcoes": [
+   "Basquete",
+   "Vôlei",
+   "Futebol",
+   "Tênis"
+  ],
+  "correta": 2,
+  "categoria": "Esportes"
+ },
+ {
+  "pergunta": "Qual animal é conhecido como o rei da selva?",
+  "opcoes": [
+   "Tigre",
+   "Leão",
+   "Urso",
+   "Lobo"
+  ],
+  "correta": 1,
+  "categoria": "Animais"
+ },
+ {
+  "pergunta": "Em qual país fica a Torre Eiffel?",
+  "opcoes": [
+   "Itália",
+   "Espanha",
+   "França",
+   "Alemanha"
+  ],
+  "correta": 2,
+  "categoria": "Geografia"
+ },
+ {
+  "pergunta": "Quantos continentes existem (modelo mais usado no Brasil)?",
+  "opcoes": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "correta": 1,
+  "categoria": "Geografia"
+ },
+ {
+  "pergunta": "Qual é o osso mais longo do corpo humano?",
+  "opcoes": [
+   "Úmero",
+   "Fêmur",
+   "Tíbia",
+   "Costela"
+  ],
+  "correta": 1,
+  "categoria": "Ciência"
+ },
+ {
+  "pergunta": "Qual é o resultado de 15 + 27?",
+  "opcoes": [
+   "41",
+   "42",
+   "43",
+   "44"
+  ],
+  "correta": 1,
+  "categoria": "Matemática"
+ },
+ {
+  "pergunta": "Quem foi o autor de 'O Pequeno Príncipe'?",
+  "opcoes": [
+   "Antoine de Saint-Exupéry",
+   "Victor Hugo",
+   "Julio Verne",
+   "Albert Camus"
+  ],
+  "correta": 0,
+  "categoria": "Literatura"
+ },
+ {
+  "pergunta": "Qual é o ponto de ebulição da água ao nível do mar?",
+  "opcoes": [
+   "90 °C",
+   "100 °C",
+   "110 °C",
+   "120 °C"
+  ],
+  "correta": 1,
+  "categoria": "Ciência"
+ },
+ {
+  "pergunta": "Qual é a moeda oficial do Japão?",
+  "opcoes": [
+   "Yuan",
+   "Won",
+   "Iene",
+   "Rupia"
+  ],
+  "correta": 2,
+  "categoria": "Geral"
+ },
+ {
+  "pergunta": "Quantas teclas tem um piano padrão?",
+  "opcoes": [
+   "66",
+   "76",
+   "88",
+   "99"
+  ],
+  "correta": 2,
+  "categoria": "Música"
+ },
+ {
+  "pergunta": "Qual é o maior planeta do Sistema Solar?",
+  "opcoes": [
+   "Saturno",
+   "Júpiter",
+   "Netuno",
+   "Urano"
+  ],
+  "correta": 1,
+  "categoria": "Ciência"
+ },
+ {
+  "pergunta": "Qual é o país com maior população do mundo atualmente?",
+  "opcoes": [
+   "Estados Unidos",
+   "Indonésia",
+   "Índia",
+   "Brasil"
+  ],
+  "correta": 2,
+  "categoria": "Geografia"
+ },
+ {
+  "pergunta": "De que cor é a caixa-preta de um avião?",
+  "opcoes": [
+   "Preta",
+   "Laranja",
+   "Vermelha",
+   "Amarela"
+  ],
+  "correta": 1,
+  "categoria": "Curiosidades"
+ },
+ {
+  "pergunta": "Qual é o menor número primo?",
+  "opcoes": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "correta": 2,
+  "categoria": "Matemática"
+ },
+ {
+  "pergunta": "Qual é a região mais populosa do Brasil?",
+  "opcoes": [
+   "Nordeste",
+   "Sul",
+   "Sudeste",
+   "Norte"
+  ],
+  "correta": 2,
+  "categoria": "Geografia"
+ },
+ {
+  "pergunta": "Qual desses animais é um mamífero?",
+  "opcoes": [
+   "Tubarão",
+   "Golfinho",
+   "Sapo",
+   "Lagarto"
+  ],
+  "correta": 1,
+  "categoria": "Animais"
+ },
+ {
+  "pergunta": "Quantos minutos tem uma hora e meia?",
+  "opcoes": [
+   "60",
+   "75",
+   "90",
+   "100"
+  ],
+  "correta": 2,
+  "categoria": "Matemática"
+ },
+ {
+  "pergunta": "Qual é o idioma oficial de Portugal?",
+  "opcoes": [
+   "Espanhol",
+   "Português",
+   "Francês",
+   "Italiano"
+  ],
+  "correta": 1,
+  "categoria": "Geral"
+ },
+ {
+  "pergunta": "Qual é a capital da França?",
+  "opcoes": [
+   "Lyon",
+   "Marselha",
+   "Paris",
+   "Nice"
+  ],
+  "correta": 2,
+  "categoria": "Geografia"
+ },
+ {
+  "pergunta": "Qual esporte é jogado com raquetes e uma peteca (volante)?",
+  "opcoes": [
+   "Vôlei",
+   "Tênis",
+   "Badminton",
+   "Golfe"
+  ],
+  "correta": 2,
+  "categoria": "Esportes"
+ },
+ {
+  "pergunta": "Qual é a estrela mais próxima da Terra?",
+  "opcoes": [
+   "Sirius",
+   "Sol",
+   "Alfa Centauri",
+   "Betelgeuse"
+  ],
+  "correta": 1,
+  "categoria": "Ciência"
+ },
+ {
+  "pergunta": "Que animal produz o mel?",
+  "opcoes": [
+   "Vespa",
+   "Mosca",
+   "Abelha",
+   "Formiga"
+  ],
+  "correta": 2,
+  "categoria": "Animais"
+ },
+ {
+  "pergunta": "Qual é o maior oceano do planeta?",
+  "opcoes": [
+   "Atlântico",
+   "Índico",
+   "Pacífico",
+   "Ártico"
+  ],
+  "correta": 2,
+  "categoria": "Geografia"
+ },
+ {
+  "pergunta": "Qual é a capital da Austrália?",
+  "opcoes": [
+   "Sydney",
+   "Camberra",
+   "Melbourne",
+   "Perth"
+  ],
+  "correta": 1,
+  "categoria": "Geografia"
+ },
+ {
+  "pergunta": "Qual planeta é conhecido como planeta vermelho?",
+  "opcoes": [
+   "Vênus",
+   "Júpiter",
+   "Marte",
+   "Mercúrio"
+  ],
+  "correta": 2,
+  "categoria": "Ciência"
+ },
+ {
+  "pergunta": "Quantos ossos tem, em média, um adulto?",
+  "opcoes": [
+   "106",
+   "206",
+   "306",
+   "406"
+  ],
+  "correta": 1,
+  "categoria": "Ciência"
+ },
+ {
+  "pergunta": "Qual é o símbolo químico do ouro?",
+  "opcoes": [
+   "Ag",
+   "Au",
+   "Or",
+   "Go"
+  ],
+  "correta": 1,
+  "categoria": "Ciência"
+ },
+ {
+  "pergunta": "Em que ano o Brasil proclamou a República?",
+  "opcoes": [
+   "1822",
+   "1888",
+   "1889",
+   "1930"
+  ],
+  "correta": 2,
+  "categoria": "História"
+ },
+ {
+  "pergunta": "Quem escreveu 'Dom Casmurro'?",
+  "opcoes": [
+   "José de Alencar",
+   "Machado de Assis",
+   "Jorge Amado",
+   "Clarice Lispector"
+  ],
+  "correta": 1,
+  "categoria": "Literatura"
+ },
+ {
+  "pergunta": "Quantos jogadores de um time de vôlei ficam em quadra?",
+  "opcoes": [
+   "5",
+   "6",
+   "7",
+   "11"
+  ],
+  "correta": 1,
+  "categoria": "Esportes"
+ },
+ {
+  "pergunta": "Qual é o menor país do mundo em área?",
+  "opcoes": [
+   "Mônaco",
+   "San Marino",
+   "Vaticano",
+   "Malta"
+  ],
+  "correta": 2,
+  "categoria": "Geografia"
+ },
+ {
+  "pergunta": "Que gás as plantas absorvem na fotossíntese?",
+  "opcoes": [
+   "Oxigênio",
+   "Nitrogênio",
+   "Gás carbônico",
+   "Hélio"
+  ],
+  "correta": 2,
+  "categoria": "Ciência"
+ },
+ {
+  "pergunta": "Qual destes é um mamífero?",
+  "opcoes": [
+   "Tubarão",
+   "Golfinho",
+   "Atum",
+   "Arraia"
+  ],
+  "correta": 1,
+  "categoria": "Animais"
+ },
+ {
+  "pergunta": "Quantos bits tem um byte?",
+  "opcoes": [
+   "4",
+   "8",
+   "16",
+   "32"
+  ],
+  "correta": 1,
+  "categoria": "Tecnologia"
+ }
+]

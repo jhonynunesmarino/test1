@@ -1,0 +1,145 @@
+{
+ "ninho-goblin": {
+  "nome": "Ninho Goblin",
+  "emoji": "🏕️",
+  "nivelMin": 3,
+  "andares": [
+   "goblin",
+   "lobo",
+   "goblin",
+   "javali",
+   "rei-goblin"
+  ],
+  "bonus": {
+   "xp": 120,
+   "moedas": 150,
+   "itens": [
+    {
+     "item": "pocao-vida-m",
+     "qtd": 2
+    },
+    {
+     "item": "pocao-sorte",
+     "qtd": 1
+    }
+   ]
+  },
+  "cooldownMin": 30
+ },
+ "catacumbas": {
+  "nome": "Catacumbas Esquecidas",
+  "emoji": "⚰️",
+  "nivelMin": 8,
+  "andares": [
+   "esqueleto",
+   "aranha",
+   "esqueleto",
+   "golem-pedra",
+   "troll"
+  ],
+  "bonus": {
+   "xp": 400,
+   "moedas": 500,
+   "itens": [
+    {
+     "item": "pocao-vida-g",
+     "qtd": 1
+    },
+    {
+     "item": "anel-prata",
+     "qtd": 1
+    },
+    {
+     "item": "pocao-protecao",
+     "qtd": 1
+    }
+   ]
+  },
+  "cooldownMin": 45
+ },
+ "templo-areia": {
+  "nome": "Templo de Areia",
+  "emoji": "🕌",
+  "nivelMin": 18,
+  "andares": [
+   "escorpiao",
+   "mumia",
+   "elemental-areia",
+   "mumia",
+   "farao"
+  ],
+  "bonus": {
+   "xp": 1500,
+   "moedas": 1800,
+   "itens": [
+    {
+     "item": "pocao-vida-g",
+     "qtd": 3
+    },
+    {
+     "item": "pocao-experiencia",
+     "qtd": 1
+    }
+   ]
+  },
+  "cooldownMin": 60
+ },
+ "covil-dragao": {
+  "nome": "Covil do Dragão",
+  "emoji": "🐲",
+  "nivelMin": 28,
+  "andares": [
+   "salamandra",
+   "golem-lava",
+   "demonio",
+   "golem-lava",
+   "dragao"
+  ],
+  "bonus": {
+   "xp": 5000,
+   "moedas": 6000,
+   "itens": [
+    {
+     "item": "elixir",
+     "qtd": 2
+    },
+    {
+     "item": "escama-dragao",
+     "qtd": 2
+    },
+    {
+     "item": "elixir-experiencia",
+     "qtd": 1
+    }
+   ]
+  },
+  "cooldownMin": 90
+ },
+ "fortaleza-gelada": {
+  "nome": "Fortaleza Gelada",
+  "emoji": "🏔️",
+  "nivelMin": 42,
+  "andares": [
+   "lobo-glacial",
+   "yeti",
+   "bruxa-gelo",
+   "golem-gelo",
+   "titan-gelo"
+  ],
+  "bonus": {
+   "xp": 3500,
+   "moedas": 3000,
+   "itens": [
+    {
+     "item": "elixir",
+     "qtd": 3
+    },
+    {
+     "item": "coracao-gelo",
+     "qtd": 1
+    }
+   ]
+  },
+  "cooldownMin": 180
+ }
+}

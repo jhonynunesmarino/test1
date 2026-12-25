@@ -1,0 +1,8 @@
+{
+ "ferreiro": {"nome":"Borin, o Ferreiro","emoji":"⚒️","area":"floresta","nivelMin":1,"fala":"Minha forja está fria. Me traga couro de fera e eu te recompenso.","entrega":{"item":"pele-lobo","qtd":3},"premio":{"moedas":90,"xp":60,"item":"pocao-vida-p","qtd":2}},
+ "herbalista": {"nome":"Mira, a Herbalista","emoji":"🌿","area":"floresta","nivelMin":1,"fala":"Estudo a gosma dos slimes. Cinco amostras bastam.","entrega":{"item":"gosma","qtd":5},"premio":{"moedas":70,"xp":50,"item":"pocao-mana-p","qtd":3}},
+ "coveiro": {"nome":"Velho Anselmo","emoji":"⚰️","area":"caverna","nivelMin":5,"fala":"Os ossos das cavernas precisam descansar. Recolha-os para mim.","entrega":{"item":"osso","qtd":6},"premio":{"moedas":180,"xp":150,"item":"pocao-vida-m","qtd":2}},
+ "piromante": {"nome":"Ígnea, a Piromante","emoji":"🔥","area":"vulcao","nivelMin":23,"fala":"A lava endurecida guarda calor. Preciso dela.","entrega":{"item":"pedra-lava","qtd":5},"premio":{"moedas":900,"xp":900,"item":"elixir","qtd":1}},
+ "vidente": {"nome":"A Vidente Cega","emoji":"🔮","area":"ruinas","nivelMin":32,"fala":"O vazio sussurra. Traga a essência dele antes que acorde.","entrega":{"item":"essencia-vazio","qtd":5},"premio":{"moedas":1600,"xp":1800,"item":"elixir","qtd":2}},
+ "explorador": {"nome":"Capitão Nevasco","emoji":"🧊","area":"geleira","nivelMin":40,"fala":"Perdi minha expedição no gelo. Junte cristais para eu reacender o farol.","entrega":{"item":"cristal-gelo","qtd":6},"premio":{"moedas":2600,"xp":2500,"item":"elixir","qtd":3}}
+}

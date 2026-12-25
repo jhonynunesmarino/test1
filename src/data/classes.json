@@ -1,0 +1,1492 @@
+{
+ "guerreiro": {
+  "nome": "Guerreiro",
+  "emoji": "🛡️",
+  "desc": "Resistente e forte no corpo a corpo. Muita vida e defesa.",
+  "principal": "forca",
+  "armaInicial": "espada-simples",
+  "atributos": {
+   "forca": 8,
+   "inteligencia": 2,
+   "destreza": 4,
+   "vitalidade": 8
+  },
+  "crescimento": {
+   "forca": 2,
+   "vitalidade": 2,
+   "destreza": 1
+  },
+  "habilidades": [
+   {
+    "id": "golpe",
+    "nome": "Golpe Poderoso",
+    "emoji": "💥",
+    "tipo": "dano",
+    "custo": 10,
+    "nivelMin": 1,
+    "desc": "Ataque pesado: 2.0x de dano.",
+    "mult": 2
+   },
+   {
+    "id": "postura",
+    "nome": "Postura Defensiva",
+    "emoji": "🛡️",
+    "tipo": "escudo",
+    "custo": 8,
+    "nivelMin": 5,
+    "desc": "Reduz em 70% o próximo ataque recebido.",
+    "reducao": 0.7
+   },
+   {
+    "id": "furia",
+    "nome": "Fúria",
+    "emoji": "🔥",
+    "tipo": "dano",
+    "custo": 20,
+    "nivelMin": 15,
+    "desc": "Golpe devastador: 3.2x de dano.",
+    "mult": 3.2
+   },
+   {
+    "id": "quebra-montanhas",
+    "nome": "Quebra-Montanhas",
+    "emoji": "⛰️",
+    "tipo": "dano",
+    "custo": 38,
+    "nivelMin": 45,
+    "desc": "Técnica suprema: 4.2x de dano.",
+    "mult": 4.2
+   }
+  ],
+  "historia": "Veterano de mil batalhas, o guerreiro confia no aço, na armadura e numa teimosia que já derrubou muralhas.",
+  "especialidade": "Linha de frente: muita vida e defesa, dano físico constante.",
+  "estilo": "Corpo a corpo defensivo",
+  "vantagens": [
+   "Mais vida e defesa entre as classes físicas",
+   "Golpes simples e confiáveis",
+   "Fácil de aprender"
+  ],
+  "desvantagens": [
+   "Pouca mana",
+   "Sem utilidade à distância",
+   "Dano em rajada menor que os assassinos"
+  ],
+  "passivas": {
+   "defPct": 0.05,
+   "maxVidaPct": 0.04
+  },
+  "passivasTexto": [
+   "🛡️ Pele de Aço: +5% de defesa e +4% de vida máxima"
+  ],
+  "racasIdeais": [
+   "humano",
+   "anao",
+   "orc",
+   "draconiano",
+   "morto-vivo"
+  ]
+ },
+ "mago": {
+  "nome": "Mago",
+  "emoji": "🔮",
+  "desc": "Dano mágico altíssimo, mas pouca vida. Depende de mana.",
+  "principal": "inteligencia",
+  "armaInicial": "cajado-simples",
+  "atributos": {
+   "forca": 2,
+   "inteligencia": 10,
+   "destreza": 4,
+   "vitalidade": 5
+  },
+  "crescimento": {
+   "inteligencia": 3,
+   "vitalidade": 1,
+   "destreza": 1
+  },
+  "habilidades": [
+   {
+    "id": "bolafogo",
+    "nome": "Bola de Fogo",
+    "emoji": "🔥",
+    "tipo": "dano",
+    "custo": 12,
+    "nivelMin": 1,
+    "desc": "Dano mágico 2.6x que ignora metade da defesa.",
+    "mult": 2.6,
+    "ignoraDef": 0.5
+   },
+   {
+    "id": "cura",
+    "nome": "Luz Curativa",
+    "emoji": "✨",
+    "tipo": "cura",
+    "custo": 14,
+    "nivelMin": 5,
+    "desc": "Recupera 45% da vida máxima.",
+    "pct": 0.45
+   },
+   {
+    "id": "meteoro",
+    "nome": "Meteoro",
+    "emoji": "☄️",
+    "tipo": "dano",
+    "custo": 28,
+    "nivelMin": 15,
+    "desc": "Dano 4.1x que ignora 70% da defesa.",
+    "mult": 4.1,
+    "ignoraDef": 0.7
+   },
+   {
+    "id": "nevasca",
+    "nome": "Nevasca Arcana",
+    "emoji": "🌨️",
+    "tipo": "dano",
+    "custo": 48,
+    "nivelMin": 45,
+    "desc": "Técnica suprema: 5x de dano.",
+    "mult": 5
+   }
+  ],
+  "historia": "Estudioso das artes arcanas, o mago troca resistência por poder: cada feitiço é um cálculo que termina em explosão.",
+  "especialidade": "Dano mágico que ignora defesa e cura própria.",
+  "estilo": "Conjurador de longo alcance",
+  "vantagens": [
+   "Magias que ignoram boa parte da defesa",
+   "Grande reserva de mana",
+   "Cura própria"
+  ],
+  "desvantagens": [
+   "Pouca vida e defesa",
+   "Depende de mana (e de poções de mana)"
+  ],
+  "passivas": {
+   "controle": 0.08,
+   "manaPorTurno": 0.02,
+   "defPct": 0.1,
+   "maxVidaPct": 0.14
+  },
+  "passivasTexto": [
+   "🔮 Domínio Arcano: -8% no custo de mana e +2% de mana extra por turno",
+   "🔰 Barreira Mística: +10% de defesa e +14% de vida máxima"
+  ],
+  "racasIdeais": [
+   "humano",
+   "elfo",
+   "elfo-negro",
+   "demonio",
+   "fada",
+   "celestial"
+  ]
+ },
+ "arqueiro": {
+  "nome": "Arqueiro",
+  "emoji": "🏹",
+  "desc": "Ataques à distância, ótimo crítico e esquiva.",
+  "principal": "destreza",
+  "armaInicial": "arco-simples",
+  "atributos": {
+   "forca": 4,
+   "inteligencia": 3,
+   "destreza": 10,
+   "vitalidade": 5
+  },
+  "crescimento": {
+   "destreza": 3,
+   "vitalidade": 1,
+   "forca": 1
+  },
+  "habilidades": [
+   {
+    "id": "tiro",
+    "nome": "Tiro Preciso",
+    "emoji": "🎯",
+    "tipo": "dano",
+    "custo": 10,
+    "nivelMin": 1,
+    "desc": "Flecha certeira: 1.9x de dano e +30% de crítico.",
+    "mult": 1.9,
+    "critBonus": 0.3
+   },
+   {
+    "id": "chuva",
+    "nome": "Chuva de Flechas",
+    "emoji": "🌧️",
+    "tipo": "dano",
+    "custo": 18,
+    "nivelMin": 5,
+    "desc": "Rajada: 2.6x de dano.",
+    "mult": 2.6
+   },
+   {
+    "id": "tirofatal",
+    "nome": "Tiro Fatal",
+    "emoji": "☠️",
+    "tipo": "dano",
+    "custo": 26,
+    "nivelMin": 15,
+    "desc": "Dano 3.2x e +50% de crítico.",
+    "mult": 3.2,
+    "critBonus": 0.5
+   },
+   {
+    "id": "chuva-estelar",
+    "nome": "Chuva Estelar",
+    "emoji": "🌠",
+    "tipo": "dano",
+    "custo": 40,
+    "nivelMin": 45,
+    "desc": "Técnica suprema: 4.2x de dano.",
+    "mult": 4.2
+   }
+  ],
+  "historia": "Criado na mata, o arqueiro prefere ver o inimigo cair antes de ele perceber que foi visto.",
+  "especialidade": "Crítico e precisão à distância.",
+  "estilo": "Atirador de crítico",
+  "vantagens": [
+   "Alta chance de crítico",
+   "Ignora parte da defesa com a precisão",
+   "Dano sustentado"
+  ],
+  "desvantagens": [
+   "Vida mediana",
+   "Sem cura nem defesa ativa"
+  ],
+  "passivas": {
+   "precisao": 0.05,
+   "crit": 0.03
+  },
+  "passivasTexto": [
+   "🎯 Olhar de Águia: +5% de precisão (ignora defesa) e +3% de crítico"
+  ],
+  "racasIdeais": [
+   "elfo",
+   "elfo-negro",
+   "fada",
+   "meio-fera"
+  ]
+ },
+ "ladino": {
+  "nome": "Ladino",
+  "emoji": "🗡️",
+  "desc": "Mestre da velocidade: ataques rápidos, críticos brutais, evasão e furtividade.",
+  "principal": "destreza",
+  "armaInicial": "adaga-simples",
+  "bonusEsquiva": 0.03,
+  "passivas": {
+   "critDano": 0.15,
+   "iniciativa": 0.1,
+   "aberturaFurtiva": true
+  },
+  "passivasTexto": [
+   "⚡ Velocidade: 10% de chance de o inimigo perder o turno",
+   "💥 Dano crítico +15% (crítico causa 1.75x)",
+   "💨 Esquiva +3% base",
+   "🌑 Furtividade: você começa cada combate furtivo (1º ataque é crítico garantido)"
+  ],
+  "atributos": {
+   "forca": 4,
+   "inteligencia": 3,
+   "destreza": 9,
+   "vitalidade": 6
+  },
+  "crescimento": {
+   "destreza": 2,
+   "forca": 1,
+   "vitalidade": 2
+  },
+  "habilidades": [
+   {
+    "id": "rapido",
+    "nome": "Ataque Rápido",
+    "emoji": "⚡",
+    "tipo": "dano",
+    "custo": 5,
+    "nivelMin": 1,
+    "golpes": 2,
+    "mult": 0.7,
+    "iniciativa": 0.3,
+    "desc": "2 golpes velozes (0.7x cada) e 30% de chance de o inimigo perder o turno."
+   },
+   {
+    "id": "furtivo",
+    "nome": "Golpe Sombrio",
+    "emoji": "🌑",
+    "tipo": "dano",
+    "custo": 9,
+    "nivelMin": 3,
+    "mult": 1.9,
+    "ignoraDef": 0.5,
+    "desc": "Golpe das sombras: 1.9x de dano ignorando 50% da defesa."
+   },
+   {
+    "id": "veneno",
+    "nome": "Adaga Venenosa",
+    "emoji": "🧪",
+    "tipo": "dano",
+    "custo": 12,
+    "nivelMin": 5,
+    "mult": 1.2,
+    "veneno": {
+     "turnos": 4,
+     "pct": 0.35
+    },
+    "desc": "1.2x de dano e envenena por 4 turnos (35% do ataque por turno, ignora defesa)."
+   },
+   {
+    "id": "passo",
+    "nome": "Passo das Sombras",
+    "emoji": "👤",
+    "tipo": "furtivo",
+    "custo": 10,
+    "nivelMin": 8,
+    "desc": "Some nas sombras: esquiva do próximo ataque e o seu próximo ataque é crítico garantido."
+   },
+   {
+    "id": "evasao",
+    "nome": "Esquiva",
+    "emoji": "💨",
+    "tipo": "esquiva",
+    "custo": 8,
+    "nivelMin": 10,
+    "desc": "Esquiva automaticamente do próximo ataque."
+   },
+   {
+    "id": "costas",
+    "nome": "Ataque pelas Costas",
+    "emoji": "🗡️",
+    "tipo": "dano",
+    "custo": 16,
+    "nivelMin": 15,
+    "mult": 2.4,
+    "ignoraDef": 0.5,
+    "furtivoMult": 1.6,
+    "abertura": true,
+    "desc": "2.4x ignorando 50% da defesa. Se estiver furtivo (início do combate ou após Passo das Sombras): +60% de dano e crítico garantido."
+   },
+   {
+    "id": "laminas",
+    "nome": "Lâminas Duplas",
+    "emoji": "⚔️",
+    "tipo": "dano",
+    "custo": 20,
+    "nivelMin": 20,
+    "golpes": 2,
+    "mult": 1.5,
+    "critBonus": 0.1,
+    "desc": "2 golpes de 1.5x com +10% de crítico cada."
+   },
+   {
+    "id": "danca",
+    "nome": "Dança das Adagas",
+    "emoji": "🌪️",
+    "tipo": "dano",
+    "custo": 30,
+    "nivelMin": 28,
+    "golpes": 4,
+    "mult": 1.1,
+    "ignoraDef": 0.3,
+    "critBonus": 0.15,
+    "desc": "4 golpes de 1.1x ignorando 30% da defesa, com +15% de crítico."
+   },
+   {
+    "id": "execucao",
+    "nome": "Execução Sombria",
+    "emoji": "☠️",
+    "tipo": "dano",
+    "custo": 34,
+    "nivelMin": 35,
+    "mult": 2.6,
+    "execucao": {
+     "limiar": 0.35,
+     "mult": 5.5
+    },
+    "desc": "2.6x de dano. Se o alvo estiver com 35% de vida ou menos: 5.5x ignorando toda a defesa."
+   },
+   {
+    "id": "sombra",
+    "nome": "Sombra Mortal",
+    "emoji": "🌘",
+    "tipo": "dano",
+    "custo": 45,
+    "nivelMin": 42,
+    "mult": 3.2,
+    "ignoraDef": 0.8,
+    "critGarantido": true,
+    "veneno": {
+     "turnos": 3,
+     "pct": 0.4
+    },
+    "esquivaApos": true,
+    "recarga": 4,
+    "desc": "Ultimate: 3.2x, ignora 80% da defesa, crítico garantido, envenena e esquiva do próximo ataque. Recarga: 4 turnos."
+   }
+  ],
+  "historia": "Nascido nas vielas, o ladino vive de esquivar, enganar e acertar quando ninguém espera.",
+  "especialidade": "Furtividade, esquiva e golpes rápidos.",
+  "estilo": "Escapista de golpes rápidos",
+  "vantagens": [
+   "Começa o combate furtivo",
+   "Esquiva e velocidade altas",
+   "Muitas habilidades"
+  ],
+  "desvantagens": [
+   "Pouca defesa bruta",
+   "Dano dos golpes isolados é moderado"
+  ],
+  "racasIdeais": [
+   "humano",
+   "elfo",
+   "elfo-negro",
+   "vampiro",
+   "meio-fera"
+  ]
+ },
+ "paladino": {
+  "nome": "Paladino",
+  "emoji": "⚜️",
+  "desc": "Cavaleiro sagrado: resistente, cura a si mesmo e atordoa inimigos.",
+  "principal": "forca",
+  "secundario": "inteligencia",
+  "armaInicial": "espada-simples",
+  "atributos": {
+   "forca": 6,
+   "inteligencia": 3,
+   "destreza": 2,
+   "vitalidade": 9
+  },
+  "crescimento": {
+   "forca": 2,
+   "vitalidade": 2,
+   "inteligencia": 1
+  },
+  "historia": "Juramentado a uma fé antiga, o paladino carrega o escudo na frente e a esperança atrás: enquanto ele estiver de pé, os outros também estarão.",
+  "especialidade": "Resistência com cura e atordoamento.",
+  "estilo": "Tanque sagrado",
+  "vantagens": [
+   "Defesa e vida altas",
+   "Cura a si mesmo ao atacar",
+   "Atordoa o inimigo"
+  ],
+  "desvantagens": [
+   "Dano baixo",
+   "Quase nenhuma esquiva ou crítico"
+  ],
+  "passivas": {
+   "defPct": 0.08,
+   "reducao": 0.03,
+   "regenPct": 0.004
+  },
+  "passivasTexto": [
+   "🛡️ Armadura Sagrada: +8% de defesa e -3% de dano recebido",
+   "🌿 Bênção: regenera 0,4% da vida por turno"
+  ],
+  "habilidades": [
+   {
+    "id": "golpesagrado",
+    "nome": "Golpe Sagrado",
+    "emoji": "💫",
+    "tipo": "dano",
+    "custo": 8,
+    "nivelMin": 1,
+    "mult": 1.7,
+    "curaPct": 0.05,
+    "desc": "1.7x de dano e cura 5% da vida máxima."
+   },
+   {
+    "id": "escudofe",
+    "nome": "Escudo da Fé",
+    "emoji": "🛡️",
+    "tipo": "escudo",
+    "custo": 9,
+    "nivelMin": 5,
+    "reducao": 0.6,
+    "curaPct": 0.08,
+    "desc": "Reduz em 60% o próximo ataque e cura 8% da vida máxima."
+   },
+   {
+    "id": "julgamento",
+    "nome": "Julgamento",
+    "emoji": "⚖️",
+    "tipo": "dano",
+    "custo": 16,
+    "nivelMin": 12,
+    "mult": 2.2,
+    "atordoa": 0.3,
+    "recarga": 2,
+    "desc": "2.2x de dano e 30% de chance de atordoar (o inimigo perde o turno). Recarga: 2 turnos."
+   },
+   {
+    "id": "auradivina",
+    "nome": "Aura Divina",
+    "emoji": "✨",
+    "tipo": "buff",
+    "custo": 22,
+    "nivelMin": 20,
+    "buff": {
+     "turnos": 4,
+     "defPct": 0.25,
+     "reducao": 0.1
+    },
+    "curaPct": 0.25,
+    "recarga": 5,
+    "desc": "Por 4 turnos: +25% de defesa e -10% de dano recebido. Cura 25% da vida. Recarga: 5 turnos."
+   },
+   {
+    "id": "martelodivino",
+    "nome": "Martelo Divino",
+    "emoji": "🔨",
+    "tipo": "dano",
+    "custo": 30,
+    "nivelMin": 32,
+    "mult": 3.4,
+    "ignoraDef": 0.2,
+    "atordoa": 0.4,
+    "recarga": 3,
+    "desc": "3.4x de dano ignorando 20% da defesa e 40% de chance de atordoar. Recarga: 3 turnos."
+   },
+   {
+    "id": "juizo",
+    "nome": "Juízo Final",
+    "emoji": "⚖️",
+    "tipo": "dano",
+    "custo": 42,
+    "nivelMin": 45,
+    "desc": "Técnica suprema: 4.3x de dano.",
+    "mult": 4.3
+   }
+  ],
+  "racasIdeais": [
+   "humano",
+   "anao",
+   "orc",
+   "draconiano",
+   "morto-vivo",
+   "celestial"
+  ]
+ },
+ "assassino": {
+  "nome": "Assassino",
+  "emoji": "🥷",
+  "desc": "Mestre do golpe fatal: crítico altíssimo, execução e veneno.",
+  "principal": "destreza",
+  "armaInicial": "adaga-simples",
+  "atributos": {
+   "forca": 5,
+   "inteligencia": 2,
+   "destreza": 9,
+   "vitalidade": 5
+  },
+  "crescimento": {
+   "destreza": 3,
+   "forca": 1,
+   "vitalidade": 1
+  },
+  "historia": "Contratado por reis e temido por todos, o assassino acredita que toda luta longa é uma luta mal planejada.",
+  "especialidade": "Dano explosivo e execução de alvos feridos.",
+  "estilo": "Explosão de crítico",
+  "vantagens": [
+   "Maior dano crítico do jogo",
+   "Execução de inimigos com pouca vida",
+   "Veneno e golpes múltiplos"
+  ],
+  "desvantagens": [
+   "Pouca vida e defesa",
+   "Sem esquiva nem cura",
+   "Depende de mana para o dano alto"
+  ],
+  "passivas": {
+   "critDano": 0.4,
+   "crit": 0.05,
+   "maxVidaPct": -0.08
+  },
+  "passivasTexto": [
+   "💥 Lâmina Afiada: crítico causa +40% de dano e +5% de chance",
+   "🩸 Corpo Frágil: -8% de vida máxima"
+  ],
+  "habilidades": [
+   {
+    "id": "golpeletal",
+    "nome": "Golpe Letal",
+    "emoji": "🗡️",
+    "tipo": "dano",
+    "custo": 8,
+    "nivelMin": 1,
+    "mult": 1.8,
+    "ignoraDef": 0.3,
+    "critBonus": 0.2,
+    "desc": "1.8x de dano ignorando 30% da defesa, com +20% de crítico."
+   },
+   {
+    "id": "corteenvenenado",
+    "nome": "Corte Envenenado",
+    "emoji": "🧪",
+    "tipo": "dano",
+    "custo": 12,
+    "nivelMin": 4,
+    "mult": 1.1,
+    "veneno": {
+     "turnos": 4,
+     "pct": 0.4
+    },
+    "desc": "1.1x de dano e veneno por 4 turnos (40% do ataque por turno)."
+   },
+   {
+    "id": "passofantasma",
+    "nome": "Passo Fantasma",
+    "emoji": "👤",
+    "tipo": "furtivo",
+    "custo": 10,
+    "nivelMin": 8,
+    "desc": "Esquiva do próximo ataque e o próximo golpe é crítico garantido."
+   },
+   {
+    "id": "execucaoletal",
+    "nome": "Execução",
+    "emoji": "☠️",
+    "tipo": "dano",
+    "custo": 24,
+    "nivelMin": 16,
+    "mult": 2.2,
+    "execucao": {
+     "limiar": 0.3,
+     "mult": 5.2
+    },
+    "desc": "2.2x de dano. Se o alvo tiver 30% de vida ou menos: 5.2x ignorando toda a defesa."
+   },
+   {
+    "id": "laminafantasma",
+    "nome": "Lâminas Fantasma",
+    "emoji": "🌫️",
+    "tipo": "dano",
+    "custo": 22,
+    "nivelMin": 24,
+    "golpes": 3,
+    "mult": 1.1,
+    "critBonus": 0.15,
+    "desc": "3 golpes de 1.1x com +15% de crítico cada."
+   },
+   {
+    "id": "dancamorte",
+    "nome": "Dança da Morte",
+    "emoji": "💀",
+    "tipo": "dano",
+    "custo": 40,
+    "nivelMin": 36,
+    "mult": 4.2,
+    "ignoraDef": 0.6,
+    "critGarantido": true,
+    "recarga": 4,
+    "desc": "4.2x, ignora 60% da defesa e é crítico garantido. Recarga: 4 turnos."
+   },
+   {
+    "id": "eclipse",
+    "nome": "Lâmina Eclipse",
+    "emoji": "🌘",
+    "tipo": "dano",
+    "custo": 48,
+    "nivelMin": 45,
+    "desc": "Técnica suprema: 4.6x de dano.",
+    "mult": 4.6
+   }
+  ],
+  "racasIdeais": [
+   "elfo",
+   "elfo-negro",
+   "orc",
+   "demonio",
+   "vampiro"
+  ]
+ },
+ "berserker": {
+  "nome": "Berserker",
+  "emoji": "🪓",
+  "desc": "Quanto menos vida, mais perigoso: rouba vida e paga com sangue.",
+  "principal": "forca",
+  "armaInicial": "espada-simples",
+  "atributos": {
+   "forca": 9,
+   "inteligencia": 1,
+   "destreza": 3,
+   "vitalidade": 8
+  },
+  "crescimento": {
+   "forca": 3,
+   "vitalidade": 2
+  },
+  "historia": "Expulso do clã por não saber parar, o berserker transformou a fúria em ofício. Cada ferida só o deixa mais perto de vencer.",
+  "especialidade": "Dano que cresce conforme a vida cai, com roubo de vida.",
+  "estilo": "Risco e recompensa",
+  "vantagens": [
+   "Ataque aumenta conforme perde vida (até +35%)",
+   "Rouba vida ao atacar",
+   "Muita vida e força"
+  ],
+  "desvantagens": [
+   "Defesa baixa",
+   "Pouquíssima mana",
+   "Habilidades custam vida"
+  ],
+  "passivas": {
+   "furiaBaixaVida": 0.35,
+   "rouboVidaBasico": 0.01,
+   "defPct": -0.18,
+   "maxManaPct": -0.1
+  },
+  "passivasTexto": [
+   "🔥 Fúria: até +35% de ataque conforme a vida diminui",
+   "🩸 Sede: ataques normais curam 1% do dano causado",
+   "🛡️ Sem Guarda: -18% de defesa"
+  ],
+  "habilidades": [
+   {
+    "id": "golpebrutal",
+    "nome": "Golpe Brutal",
+    "emoji": "🪓",
+    "tipo": "dano",
+    "custo": 6,
+    "nivelMin": 1,
+    "mult": 1.5,
+    "desc": "1.5x de dano."
+   },
+   {
+    "id": "frenesi",
+    "nome": "Frenesi",
+    "emoji": "😡",
+    "tipo": "dano",
+    "custo": 6,
+    "nivelMin": 5,
+    "golpes": 2,
+    "mult": 1.3,
+    "custoVida": 0.08,
+    "desc": "2 golpes de 1.3x. Custa 8% da vida máxima."
+   },
+   {
+    "id": "sedesangue",
+    "nome": "Sede de Sangue",
+    "emoji": "🩸",
+    "tipo": "dano",
+    "custo": 12,
+    "nivelMin": 10,
+    "mult": 1.9,
+    "rouboVida": 0.2,
+    "desc": "1.9x de dano e recupera 20% do dano causado."
+   },
+   {
+    "id": "gritoguerra",
+    "nome": "Grito de Guerra",
+    "emoji": "📣",
+    "tipo": "buff",
+    "custo": 10,
+    "nivelMin": 16,
+    "buff": {
+     "turnos": 3,
+     "atkPct": 0.3,
+     "crit": 0.1
+    },
+    "custoVida": 0.1,
+    "recarga": 4,
+    "desc": "Por 3 turnos: +30% de ataque e +10% de crítico. Custa 10% da vida. Recarga: 4 turnos."
+   },
+   {
+    "id": "furiafinal",
+    "nome": "Fúria Final",
+    "emoji": "💥",
+    "tipo": "dano",
+    "custo": 18,
+    "nivelMin": 28,
+    "mult": 4.4,
+    "custoVida": 0.2,
+    "vidaMax": 0.6,
+    "recarga": 3,
+    "desc": "4.4x de dano. Custa 20% da vida e só pode ser usada com 60% de vida ou menos. Recarga: 3 turnos."
+   },
+   {
+    "id": "cataclismo",
+    "nome": "Cataclismo",
+    "emoji": "🌋",
+    "tipo": "dano",
+    "custo": 30,
+    "nivelMin": 45,
+    "desc": "Técnica suprema: 5x de dano.",
+    "mult": 5
+   }
+  ],
+  "racasIdeais": [
+   "anao",
+   "orc",
+   "demonio",
+   "vampiro",
+   "draconiano",
+   "meio-fera"
+  ]
+ },
+ "necromante": {
+  "nome": "Necromante",
+  "emoji": "💀",
+  "desc": "Dano sombrio ao longo do tempo, roubo de vida e servos mortos-vivos.",
+  "principal": "inteligencia",
+  "armaInicial": "cajado-simples",
+  "atributos": {
+   "forca": 2,
+   "inteligencia": 10,
+   "destreza": 3,
+   "vitalidade": 5
+  },
+  "crescimento": {
+   "inteligencia": 3,
+   "vitalidade": 1,
+   "destreza": 1
+  },
+  "historia": "Depois de perder tudo para a morte, o necromante decidiu aprender o idioma dela. Hoje os mortos obedecem; os vivos, só com um pouco de convencimento.",
+  "especialidade": "Dano contínuo, drenagem de vida e invocações.",
+  "estilo": "Conjurador sombrio",
+  "vantagens": [
+   "Veneno e roubo de vida",
+   "Servos que atacam sozinhos",
+   "Resiste a elementos sombrios"
+  ],
+  "desvantagens": [
+   "Pouca vida",
+   "Depende de mana",
+   "Dano inicial baixo"
+  ],
+  "passivas": {
+   "manaPorTurno": 0.02,
+   "resElem": 0.08,
+   "maxVidaPct": -0.05
+  },
+  "passivasTexto": [
+   "🌑 Pacto Sombrio: +2% de mana por turno e +8% de resistência elemental",
+   "🩸 Corpo Frágil: -5% de vida máxima"
+  ],
+  "habilidades": [
+   {
+    "id": "toquesombrio",
+    "nome": "Toque Sombrio",
+    "emoji": "🌑",
+    "tipo": "dano",
+    "custo": 12,
+    "nivelMin": 1,
+    "mult": 1.9,
+    "ignoraDef": 0.4,
+    "veneno": {
+     "turnos": 3,
+     "pct": 0.3
+    },
+    "desc": "1.9x de dano ignorando 40% da defesa e envenena por 3 turnos."
+   },
+   {
+    "id": "drenarvida",
+    "nome": "Drenar Vida",
+    "emoji": "🩸",
+    "tipo": "dano",
+    "custo": 14,
+    "nivelMin": 5,
+    "mult": 1.6,
+    "rouboVida": 0.6,
+    "desc": "1.6x de dano e cura 60% do dano causado."
+   },
+   {
+    "id": "servoesqueletico",
+    "nome": "Servo Esquelético",
+    "emoji": "💀",
+    "tipo": "invocacao",
+    "custo": 18,
+    "nivelMin": 10,
+    "invoca": {
+     "nome": "Servo Esquelético",
+     "emoji": "💀",
+     "turnos": 5,
+     "pct": 0.45
+    },
+    "desc": "Invoca um esqueleto por 5 turnos: ataca todo turno com 45% do seu ataque."
+   },
+   {
+    "id": "praga",
+    "nome": "Praga",
+    "emoji": "☣️",
+    "tipo": "debuff",
+    "custo": 14,
+    "nivelMin": 16,
+    "enfraquece": {
+     "turnos": 4,
+     "pct": 0.3
+    },
+    "veneno": {
+     "turnos": 4,
+     "pct": 0.2
+    },
+    "desc": "O inimigo causa 30% menos dano por 4 turnos e sofre veneno."
+   },
+   {
+    "id": "ceifaralmas",
+    "nome": "Ceifar Almas",
+    "emoji": "⚰️",
+    "tipo": "dano",
+    "custo": 30,
+    "nivelMin": 26,
+    "mult": 2.6,
+    "execucao": {
+     "limiar": 0.3,
+     "mult": 5
+    },
+    "desc": "2.6x de dano. Se o alvo tiver 30% de vida ou menos: 5.0x ignorando toda a defesa."
+   },
+   {
+    "id": "legiaomorta",
+    "nome": "Legião Morta",
+    "emoji": "👻",
+    "tipo": "invocacao",
+    "custo": 38,
+    "nivelMin": 36,
+    "invoca": {
+     "nome": "Legião Morta",
+     "emoji": "👻",
+     "turnos": 4,
+     "pct": 0.8
+    },
+    "recarga": 5,
+    "desc": "Invoca a legião por 4 turnos: ataca com 80% do seu ataque por turno. Recarga: 5 turnos."
+   },
+   {
+    "id": "ceifa",
+    "nome": "Ceifa de Almas",
+    "emoji": "💀",
+    "tipo": "dano",
+    "custo": 46,
+    "nivelMin": 45,
+    "desc": "Técnica suprema: 4x de dano.",
+    "mult": 4
+   }
+  ],
+  "racasIdeais": [
+   "elfo-negro",
+   "demonio",
+   "vampiro",
+   "morto-vivo"
+  ]
+ },
+ "invocador": {
+  "nome": "Invocador",
+  "emoji": "🔱",
+  "desc": "Deixa os espíritos lutarem: invocações fortes, pets mais eficientes.",
+  "principal": "inteligencia",
+  "armaInicial": "cajado-simples",
+  "atributos": {
+   "forca": 2,
+   "inteligencia": 9,
+   "destreza": 3,
+   "vitalidade": 6
+  },
+  "crescimento": {
+   "inteligencia": 2,
+   "vitalidade": 2,
+   "destreza": 1
+  },
+  "historia": "Um pacto com seres de outros planos transformou o invocador em porta-voz de gente que prefere não aparecer. Eles mandam, ele só chama.",
+  "especialidade": "Invocações que atacam e protegem, pets 50% mais fortes.",
+  "estilo": "Controlador de aliados",
+  "vantagens": [
+   "Invocações atacam todo turno",
+   "Pets ganham +50% de bônus",
+   "Boa vida para um conjurador"
+  ],
+  "desvantagens": [
+   "Ataque próprio fraco",
+   "Invocações duram poucos turnos",
+   "Gasta muita mana"
+  ],
+  "passivas": {
+   "petBonusPct": 0.5,
+   "manaPorTurno": 0.02,
+   "atkPct": -0.05
+  },
+  "passivasTexto": [
+   "🐾 Laço Espiritual: pets ganham +50% de bônus",
+   "💧 +2% de mana por turno",
+   "⚔️ Mãos Pouco Treinadas: -5% de ataque próprio"
+  ],
+  "habilidades": [
+   {
+    "id": "espiritolobo",
+    "nome": "Espírito do Lobo",
+    "emoji": "🐺",
+    "tipo": "invocacao",
+    "custo": 10,
+    "nivelMin": 1,
+    "invoca": {
+     "nome": "Espírito do Lobo",
+     "emoji": "🐺",
+     "turnos": 4,
+     "pct": 0.75
+    },
+    "desc": "Invoca um lobo por 4 turnos: ataca com 75% do seu ataque por turno."
+   },
+   {
+    "id": "ordem",
+    "nome": "Ordem Espiritual",
+    "emoji": "👻",
+    "tipo": "dano",
+    "custo": 8,
+    "nivelMin": 3,
+    "desc": "Lança um espírito no alvo: 1.8x de dano, ignora 30% da defesa.",
+    "mult": 1.8,
+    "ignoraDef": 0.3
+   },
+   {
+    "id": "golempedra",
+    "nome": "Golem de Pedra",
+    "emoji": "🗿",
+    "tipo": "invocacao",
+    "custo": 16,
+    "nivelMin": 6,
+    "invoca": {
+     "nome": "Golem de Pedra",
+     "emoji": "🗿",
+     "turnos": 3,
+     "pct": 0.5
+    },
+    "escudoPct": 0.5,
+    "desc": "Invoca um golem por 3 turnos (50% do ataque) e reduz em 50% o próximo ataque recebido."
+   },
+   {
+    "id": "fenix",
+    "nome": "Fênix Renascida",
+    "emoji": "🔥",
+    "tipo": "invocacao",
+    "custo": 24,
+    "nivelMin": 14,
+    "invoca": {
+     "nome": "Fênix",
+     "emoji": "🔥",
+     "turnos": 3,
+     "pct": 0.75
+    },
+    "curaPct": 0.25,
+    "desc": "Invoca uma fênix por 3 turnos (75% do ataque) e cura 25% da vida."
+   },
+   {
+    "id": "pactomana",
+    "nome": "Pacto de Mana",
+    "emoji": "🔷",
+    "tipo": "mana",
+    "custo": 0,
+    "nivelMin": 20,
+    "manaPct": 0.35,
+    "recarga": 5,
+    "desc": "Recupera 35% da mana máxima. Recarga: 5 turnos."
+   },
+   {
+    "id": "avatar",
+    "nome": "Avatar Ancestral",
+    "emoji": "🌟",
+    "tipo": "invocacao",
+    "custo": 36,
+    "nivelMin": 30,
+    "invoca": {
+     "nome": "Avatar Ancestral",
+     "emoji": "🌟",
+     "turnos": 4,
+     "pct": 1.4
+    },
+    "recarga": 5,
+    "desc": "Invoca um avatar por 4 turnos: ataca com 140% do seu ataque por turno. Recarga: 5 turnos."
+   },
+   {
+    "id": "furia-espiritos",
+    "nome": "Fúria dos Espíritos",
+    "emoji": "👻",
+    "tipo": "dano",
+    "custo": 44,
+    "nivelMin": 45,
+    "desc": "Técnica suprema: 4.2x de dano.",
+    "mult": 4.2
+   }
+  ],
+  "racasIdeais": [
+   "demonio",
+   "draconiano",
+   "fada",
+   "morto-vivo",
+   "celestial"
+  ]
+ },
+ "cavaleiro-arcano": {
+  "nome": "Cavaleiro Arcano",
+  "emoji": "✨",
+  "desc": "Híbrido de espada e magia: lâminas encantadas e barreiras.",
+  "principal": "forca",
+  "secundario": "inteligencia",
+  "armaInicial": "espada-simples",
+  "atributos": {
+   "forca": 8,
+   "inteligencia": 6,
+   "destreza": 3,
+   "vitalidade": 8
+  },
+  "crescimento": {
+   "forca": 2,
+   "inteligencia": 3,
+   "vitalidade": 1
+  },
+  "historia": "Formado numa ordem que dizia ser impossível dominar a espada e a magia ao mesmo tempo, o cavaleiro arcano não ouviu o resto da frase.",
+  "especialidade": "Dano mágico pela lâmina e barreiras que devolvem mana.",
+  "estilo": "Híbrido equilibrado",
+  "vantagens": [
+   "Habilidades escalam pela Inteligência",
+   "Boa mana e defesa",
+   "Barreira que recupera mana"
+  ],
+  "desvantagens": [
+   "Nenhum número é o melhor da classe",
+   "Usa mana em quase tudo"
+  ],
+  "passivas": {
+   "maxManaPct": 0.1,
+   "defPct": 0.14,
+   "controle": 0.05,
+   "reducao": 0.03,
+   "maxVidaPct": 0.16
+  },
+  "passivasTexto": [
+   "🔷 Reserva Arcana: +10% de mana máxima e -5% no custo de mana",
+   "🛡️ Aço Encantado: +14% de defesa, +16% de vida máxima e -3% de dano recebido"
+  ],
+  "habilidades": [
+   {
+    "id": "laminaarcana",
+    "nome": "Lâmina Arcana",
+    "emoji": "🔮",
+    "tipo": "dano",
+    "custo": 10,
+    "nivelMin": 1,
+    "mult": 2.6,
+    "ignoraDef": 0.25,
+    "escala": "secundario",
+    "desc": "2.6x de dano (escala com Inteligência) ignorando 25% da defesa."
+   },
+   {
+    "id": "barreiraarcana",
+    "nome": "Barreira Arcana",
+    "emoji": "🔰",
+    "tipo": "escudo",
+    "custo": 8,
+    "nivelMin": 5,
+    "reducao": 0.5,
+    "manaPct": 0.15,
+    "desc": "Reduz em 50% o próximo ataque e recupera 15% da mana."
+   },
+   {
+    "id": "corteelemental",
+    "nome": "Corte Elemental",
+    "emoji": "⚡",
+    "tipo": "dano",
+    "custo": 18,
+    "nivelMin": 12,
+    "mult": 3.4,
+    "ignoraDef": 0.4,
+    "escala": "secundario",
+    "desc": "3.4x de dano (escala com Inteligência) ignorando 40% da defesa e recupera 4% do dano causado.",
+    "rouboVida": 0.04
+   },
+   {
+    "id": "fusaoarcana",
+    "nome": "Fusão Arcana",
+    "emoji": "🌀",
+    "tipo": "buff",
+    "custo": 20,
+    "nivelMin": 20,
+    "buff": {
+     "turnos": 4,
+     "atkPct": 0.3,
+     "defPct": 0.15
+    },
+    "recarga": 5,
+    "desc": "Por 4 turnos: +30% de ataque e +15% de defesa. Recarga: 5 turnos."
+   },
+   {
+    "id": "ruptura",
+    "nome": "Ruptura Arcana",
+    "emoji": "💫",
+    "tipo": "dano",
+    "custo": 32,
+    "nivelMin": 32,
+    "mult": 4.2,
+    "ignoraDef": 0.6,
+    "escala": "secundario",
+    "recarga": 3,
+    "desc": "4.2x de dano (escala com Inteligência) ignorando 60% da defesa. Recarga: 3 turnos."
+   },
+   {
+    "id": "ruptura-runica",
+    "nome": "Ruptura Rúnica",
+    "emoji": "🔮",
+    "tipo": "dano",
+    "custo": 44,
+    "nivelMin": 45,
+    "desc": "Técnica suprema: 4.8x de dano.",
+    "mult": 4.8
+   }
+  ],
+  "racasIdeais": [
+   "humano",
+   "anao",
+   "vampiro",
+   "draconiano",
+   "morto-vivo"
+  ]
+ },
+ "monge": {
+  "nome": "Monge",
+  "emoji": "🥋",
+  "desc": "Punhos velozes, esquiva e meditação: luta sem depender de armas pesadas.",
+  "principal": "destreza",
+  "armaInicial": "adaga-simples",
+  "atributos": {
+   "forca": 5,
+   "inteligencia": 3,
+   "destreza": 7,
+   "vitalidade": 7
+  },
+  "crescimento": {
+   "destreza": 2,
+   "vitalidade": 2,
+   "forca": 1
+  },
+  "historia": "Treinado em um mosteiro onde o silêncio é a primeira lição, o monge faz do corpo a própria arma e da calma, a própria armadura.",
+  "especialidade": "Combos rápidos, esquiva e recuperação de mana.",
+  "estilo": "Artista marcial",
+  "vantagens": [
+   "Velocidade e esquiva altas",
+   "Recupera vida e mana com meditação",
+   "Combos de muitos golpes"
+  ],
+  "desvantagens": [
+   "Cada golpe isolado é fraco",
+   "Precisa de equilíbrio entre atributos"
+  ],
+  "passivas": {
+   "velocidade": 0.06,
+   "manaPorTurno": 0.03
+  },
+  "bonusEsquiva": 0.04,
+  "passivasTexto": [
+   "⚡ Reflexos: 6% de chance de o inimigo perder o turno",
+   "💨 Passo Leve: +4% de esquiva",
+   "🧘 Foco: +3% de mana por turno"
+  ],
+  "habilidades": [
+   {
+    "id": "punhorapido",
+    "nome": "Punhos Rápidos",
+    "emoji": "👊",
+    "tipo": "dano",
+    "custo": 6,
+    "nivelMin": 1,
+    "golpes": 3,
+    "mult": 0.7,
+    "desc": "3 golpes de 0.7x."
+   },
+   {
+    "id": "meditacao",
+    "nome": "Meditação",
+    "emoji": "🧘",
+    "tipo": "cura",
+    "custo": 8,
+    "nivelMin": 5,
+    "pct": 0.25,
+    "manaPct": 0.2,
+    "recarga": 3,
+    "desc": "Recupera 25% da vida e 20% da mana. Recarga: 3 turnos."
+   },
+   {
+    "id": "palmaatordoante",
+    "nome": "Palma Atordoante",
+    "emoji": "🖐️",
+    "tipo": "dano",
+    "custo": 12,
+    "nivelMin": 10,
+    "mult": 1.8,
+    "atordoa": 0.35,
+    "desc": "1.8x de dano e 35% de chance de atordoar."
+   },
+   {
+    "id": "posturafluida",
+    "nome": "Postura Fluida",
+    "emoji": "💨",
+    "tipo": "esquiva",
+    "custo": 8,
+    "nivelMin": 16,
+    "curaPct": 0.08,
+    "desc": "Esquiva do próximo ataque e cura 8% da vida."
+   },
+   {
+    "id": "palmaexplosiva",
+    "nome": "Palma Explosiva",
+    "emoji": "💥",
+    "tipo": "dano",
+    "custo": 26,
+    "nivelMin": 26,
+    "mult": 3,
+    "ignoraDef": 0.8,
+    "recarga": 3,
+    "desc": "3.0x de dano ignorando 80% da defesa. Recarga: 3 turnos."
+   },
+   {
+    "id": "milpunhos",
+    "nome": "Mil Punhos",
+    "emoji": "🌪️",
+    "tipo": "dano",
+    "custo": 40,
+    "nivelMin": 38,
+    "golpes": 5,
+    "mult": 0.85,
+    "critBonus": 0.1,
+    "recarga": 4,
+    "desc": "5 golpes de 0.85x com +10% de crítico cada. Recarga: 4 turnos."
+   },
+   {
+    "id": "punho-celeste",
+    "nome": "Punho Celeste",
+    "emoji": "👊",
+    "tipo": "dano",
+    "custo": 42,
+    "nivelMin": 45,
+    "desc": "Técnica suprema: 4.3x de dano.",
+    "mult": 4.3
+   }
+  ],
+  "racasIdeais": [
+   "anao",
+   "orc",
+   "fada",
+   "meio-fera",
+   "celestial"
+  ]
+ },
+ "druida": {
+  "nome": "Druida",
+  "emoji": "🌿",
+  "desc": "Magia da natureza: espinhos venenosos, cura e controle do inimigo.",
+  "principal": "inteligencia",
+  "armaInicial": "cajado-simples",
+  "atributos": {
+   "forca": 2,
+   "inteligencia": 8,
+   "destreza": 3,
+   "vitalidade": 7
+  },
+  "crescimento": {
+   "inteligencia": 2,
+   "vitalidade": 2,
+   "destreza": 1
+  },
+  "historia": "Guardião de bosques que ninguém mais lembra, o druida fala com raízes, ventos e feras, e eles costumam concordar com ele.",
+  "especialidade": "Cura, veneno e enfraquecimento do inimigo.",
+  "estilo": "Sustentação natural",
+  "vantagens": [
+   "Cura forte e regeneração",
+   "Enfraquece e atordoa o inimigo",
+   "Pets mais fortes (+25%)"
+  ],
+  "desvantagens": [
+   "Dano de explosão menor",
+   "Depende de mana"
+  ],
+  "passivas": {
+   "regenPct": 0.008,
+   "petBonusPct": 0.25,
+   "resElem": 0.06
+  },
+  "passivasTexto": [
+   "🌱 Vida Selvagem: regenera 0,8% da vida por turno",
+   "🐾 Pets ganham +25% de bônus",
+   "🍃 +6% de resistência elemental"
+  ],
+  "habilidades": [
+   {
+    "id": "espinhos",
+    "nome": "Espinhos",
+    "emoji": "🌵",
+    "tipo": "dano",
+    "custo": 10,
+    "nivelMin": 1,
+    "mult": 1.7,
+    "ignoraDef": 0.3,
+    "veneno": {
+     "turnos": 3,
+     "pct": 0.3
+    },
+    "desc": "1.7x de dano ignorando 30% da defesa e envenena por 3 turnos."
+   },
+   {
+    "id": "curanatural",
+    "nome": "Cura Natural",
+    "emoji": "🌿",
+    "tipo": "cura",
+    "custo": 14,
+    "nivelMin": 5,
+    "pct": 0.35,
+    "desc": "Recupera 35% da vida máxima."
+   },
+   {
+    "id": "raizes",
+    "nome": "Raízes Prendedoras",
+    "emoji": "🌱",
+    "tipo": "debuff",
+    "custo": 14,
+    "nivelMin": 12,
+    "enfraquece": {
+     "turnos": 3,
+     "pct": 0.35
+    },
+    "atordoa": 0.3,
+    "desc": "O inimigo causa 35% menos dano por 3 turnos e tem 30% de chance de perder o turno."
+   },
+   {
+    "id": "tempestade",
+    "nome": "Tempestade Natural",
+    "emoji": "⛈️",
+    "tipo": "dano",
+    "custo": 28,
+    "nivelMin": 22,
+    "mult": 3,
+    "ignoraDef": 0.4,
+    "recarga": 2,
+    "desc": "3.0x de dano ignorando 40% da defesa. Recarga: 2 turnos."
+   },
+   {
+    "id": "formaselvagem",
+    "nome": "Forma Selvagem",
+    "emoji": "🐻",
+    "tipo": "buff",
+    "custo": 26,
+    "nivelMin": 30,
+    "buff": {
+     "turnos": 4,
+     "atkPct": 0.3,
+     "defPct": 0.2
+    },
+    "curaPct": 0.15,
+    "recarga": 5,
+    "desc": "Por 4 turnos: +30% de ataque e +20% de defesa. Cura 15% da vida. Recarga: 5 turnos."
+   },
+   {
+    "id": "ira-natureza",
+    "nome": "Ira da Natureza",
+    "emoji": "🌳",
+    "tipo": "dano",
+    "custo": 42,
+    "nivelMin": 45,
+    "desc": "Técnica suprema: 4.2x de dano.",
+    "mult": 4.2
+   }
+  ],
+  "racasIdeais": [
+   "elfo",
+   "fada",
+   "meio-fera",
+   "celestial"
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+[
+ {
+  "nome": "Carregador de caixas",
+  "emoji": "📦",
+  "nivelMin": 1
+ },
+ {
+  "nome": "Ajudante de ferreiro",
+  "emoji": "⚒️",
+  "nivelMin": 1
+ },
+ {
+  "nome": "Colhedor de ervas",
+  "emoji": "🌿",
+  "nivelMin": 1
+ },
+ {
+  "nome": "Guarda da cidade",
+  "emoji": "💂",
+  "nivelMin": 5
+ },
+ {
+  "nome": "Escolta de caravana",
+  "emoji": "🐪",
+  "nivelMin": 10
+ },
+ {
+  "nome": "Caçador de recompensas",
+  "emoji": "🎯",
+  "nivelMin": 20
+ },
+ {
+  "nome": "Mercenário real",
+  "emoji": "👑",
+  "nivelMin": 30
+ }
+]

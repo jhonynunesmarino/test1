@@ -1,0 +1,998 @@
+{
+ "slime": {
+  "nome": "Slime",
+  "emoji": "🟢",
+  "nivel": 1,
+  "area": "floresta",
+  "chefe": false,
+  "hp": 57,
+  "atk": 16,
+  "def": 0,
+  "xp": 13,
+  "moedas": 10,
+  "drops": [
+   {
+    "item": "gosma",
+    "chance": 0.7
+   },
+   {
+    "item": "pocao-vida-p",
+    "chance": 0.08
+   },
+   {
+    "item": "pocao-sorte",
+    "chance": 0.02
+   }
+  ],
+  "elemento": "veneno"
+ },
+ "lobo": {
+  "nome": "Lobo Selvagem",
+  "emoji": "🐺",
+  "nivel": 2,
+  "area": "floresta",
+  "chefe": false,
+  "hp": 91,
+  "atk": 29,
+  "def": 1,
+  "xp": 22,
+  "moedas": 17,
+  "drops": [
+   {
+    "item": "pele-lobo",
+    "chance": 0.6
+   },
+   {
+    "item": "pocao-vida-p",
+    "chance": 0.08
+   },
+   {
+    "item": "pocao-sorte",
+    "chance": 0.02
+   }
+  ]
+ },
+ "goblin": {
+  "nome": "Goblin",
+  "emoji": "👺",
+  "nivel": 3,
+  "area": "floresta",
+  "chefe": false,
+  "hp": 134,
+  "atk": 37,
+  "def": 3,
+  "xp": 28,
+  "moedas": 22,
+  "drops": [
+   {
+    "item": "orelha-goblin",
+    "chance": 0.6
+   },
+   {
+    "item": "pocao-vida-p",
+    "chance": 0.1
+   },
+   {
+    "item": "pocao-sorte",
+    "chance": 0.02
+   }
+  ]
+ },
+ "javali": {
+  "nome": "Javali Furioso",
+  "emoji": "🐗",
+  "nivel": 4,
+  "area": "floresta",
+  "chefe": false,
+  "hp": 188,
+  "atk": 50,
+  "def": 4,
+  "xp": 37,
+  "moedas": 29,
+  "drops": [
+   {
+    "item": "pele-lobo",
+    "chance": 0.4
+   },
+   {
+    "item": "pocao-vida-p",
+    "chance": 0.1
+   },
+   {
+    "item": "pocao-sorte",
+    "chance": 0.02
+   }
+  ]
+ },
+ "morcego": {
+  "nome": "Morcego Gigante",
+  "emoji": "🦇",
+  "nivel": 5,
+  "area": "caverna",
+  "chefe": false,
+  "hp": 168,
+  "atk": 59,
+  "def": 3,
+  "xp": 40,
+  "moedas": 30,
+  "drops": [
+   {
+    "item": "asa-morcego",
+    "chance": 0.6
+   },
+   {
+    "item": "pocao-mana-p",
+    "chance": 0.1
+   },
+   {
+    "item": "pocao-destreza",
+    "chance": 0.02
+   }
+  ],
+  "elemento": "sombra"
+ },
+ "esqueleto": {
+  "nome": "Esqueleto",
+  "emoji": "💀",
+  "nivel": 7,
+  "area": "caverna",
+  "chefe": false,
+  "hp": 298,
+  "atk": 70,
+  "def": 8,
+  "xp": 57,
+  "moedas": 43,
+  "drops": [
+   {
+    "item": "osso",
+    "chance": 0.6
+   },
+   {
+    "item": "pocao-vida-p",
+    "chance": 0.12
+   },
+   {
+    "item": "pocao-destreza",
+    "chance": 0.02
+   }
+  ],
+  "elemento": "sombra"
+ },
+ "aranha": {
+  "nome": "Aranha Venenosa",
+  "emoji": "🕷️",
+  "nivel": 8,
+  "area": "caverna",
+  "chefe": false,
+  "hp": 313,
+  "atk": 93,
+  "def": 7,
+  "xp": 64,
+  "moedas": 48,
+  "drops": [
+   {
+    "item": "veneno",
+    "chance": 0.45
+   },
+   {
+    "item": "pocao-vida-m",
+    "chance": 0.05
+   },
+   {
+    "item": "pocao-destreza",
+    "chance": 0.02
+   }
+  ],
+  "elemento": "veneno"
+ },
+ "golem-pedra": {
+  "nome": "Golem de Pedra",
+  "emoji": "🗿",
+  "nivel": 9,
+  "area": "caverna",
+  "chefe": false,
+  "hp": 519,
+  "atk": 86,
+  "def": 15,
+  "xp": 77,
+  "moedas": 58,
+  "drops": [
+   {
+    "item": "osso",
+    "chance": 0.3
+   },
+   {
+    "item": "anel-bronze",
+    "chance": 0.04
+   },
+   {
+    "item": "pocao-destreza",
+    "chance": 0.02
+   }
+  ],
+  "elemento": "terra"
+ },
+ "sapo": {
+  "nome": "Sapo Gigante",
+  "emoji": "🐸",
+  "nivel": 11,
+  "area": "pantano",
+  "chefe": false,
+  "hp": 514,
+  "atk": 100,
+  "def": 10,
+  "xp": 76,
+  "moedas": 58,
+  "drops": [
+   {
+    "item": "lodo",
+    "chance": 0.6
+   },
+   {
+    "item": "pocao-vida-m",
+    "chance": 0.06
+   },
+   {
+    "item": "pocao-protecao",
+    "chance": 0.02
+   },
+   {
+    "item": "pocao-resistencia-elemental",
+    "chance": 0.02
+   }
+  ],
+  "elemento": "veneno"
+ },
+ "zumbi": {
+  "nome": "Zumbi",
+  "emoji": "🧟",
+  "nivel": 13,
+  "area": "pantano",
+  "chefe": false,
+  "hp": 768,
+  "atk": 114,
+  "def": 14,
+  "xp": 97,
+  "moedas": 73,
+  "drops": [
+   {
+    "item": "lodo",
+    "chance": 0.4
+   },
+   {
+    "item": "osso",
+    "chance": 0.4
+   },
+   {
+    "item": "pocao-vida-m",
+    "chance": 0.07
+   },
+   {
+    "item": "pocao-protecao",
+    "chance": 0.02
+   },
+   {
+    "item": "pocao-resistencia-elemental",
+    "chance": 0.02
+   }
+  ],
+  "elemento": "sombra"
+ },
+ "bruxa": {
+  "nome": "Bruxa do Pântano",
+  "emoji": "🧙‍♀️",
+  "nivel": 15,
+  "area": "pantano",
+  "chefe": false,
+  "hp": 702,
+  "atk": 166,
+  "def": 13,
+  "xp": 130,
+  "moedas": 98,
+  "drops": [
+   {
+    "item": "ectoplasma",
+    "chance": 0.4
+   },
+   {
+    "item": "pocao-mana-m",
+    "chance": 0.1
+   },
+   {
+    "item": "colar-sabio",
+    "chance": 0.04
+   },
+   {
+    "item": "pocao-protecao",
+    "chance": 0.02
+   },
+   {
+    "item": "pocao-resistencia-elemental",
+    "chance": 0.02
+   }
+  ],
+  "elemento": "sombra"
+ },
+ "cobra": {
+  "nome": "Naja Gigante",
+  "emoji": "🐍",
+  "nivel": 16,
+  "area": "pantano",
+  "chefe": false,
+  "hp": 769,
+  "atk": 168,
+  "def": 14,
+  "xp": 127,
+  "moedas": 96,
+  "drops": [
+   {
+    "item": "escama",
+    "chance": 0.5
+   },
+   {
+    "item": "veneno",
+    "chance": 0.3
+   },
+   {
+    "item": "pocao-protecao",
+    "chance": 0.02
+   },
+   {
+    "item": "pocao-resistencia-elemental",
+    "chance": 0.02
+   }
+  ],
+  "elemento": "veneno"
+ },
+ "escorpiao": {
+  "nome": "Escorpião Gigante",
+  "emoji": "🦂",
+  "nivel": 17,
+  "area": "deserto",
+  "chefe": false,
+  "hp": 932,
+  "atk": 169,
+  "def": 21,
+  "xp": 123,
+  "moedas": 93,
+  "drops": [
+   {
+    "item": "veneno",
+    "chance": 0.4
+   },
+   {
+    "item": "areia-magica",
+    "chance": 0.3
+   },
+   {
+    "item": "pocao-resistencia",
+    "chance": 0.02
+   },
+   {
+    "item": "pocao-fortuna",
+    "chance": 0.02
+   }
+  ],
+  "elemento": "veneno"
+ },
+ "mumia": {
+  "nome": "Múmia",
+  "emoji": "🧻",
+  "nivel": 19,
+  "area": "deserto",
+  "chefe": false,
+  "hp": 1317,
+  "atk": 153,
+  "def": 23,
+  "xp": 149,
+  "moedas": 112,
+  "drops": [
+   {
+    "item": "bandagem",
+    "chance": 0.55
+   },
+   {
+    "item": "pocao-vida-m",
+    "chance": 0.08
+   },
+   {
+    "item": "pocao-resistencia",
+    "chance": 0.02
+   },
+   {
+    "item": "pocao-fortuna",
+    "chance": 0.02
+   }
+  ],
+  "elemento": "sombra"
+ },
+ "elemental-areia": {
+  "nome": "Elemental de Areia",
+  "emoji": "🌪️",
+  "nivel": 21,
+  "area": "deserto",
+  "chefe": false,
+  "hp": 1531,
+  "atk": 181,
+  "def": 28,
+  "xp": 177,
+  "moedas": 133,
+  "drops": [
+   {
+    "item": "areia-magica",
+    "chance": 0.55
+   },
+   {
+    "item": "amuleto-vida",
+    "chance": 0.04
+   },
+   {
+    "item": "pocao-resistencia",
+    "chance": 0.02
+   },
+   {
+    "item": "pocao-fortuna",
+    "chance": 0.02
+   }
+  ],
+  "elemento": "terra"
+ },
+ "salamandra": {
+  "nome": "Salamandra de Fogo",
+  "emoji": "🦎",
+  "nivel": 24,
+  "area": "vulcao",
+  "chefe": false,
+  "hp": 1567,
+  "atk": 226,
+  "def": 24,
+  "xp": 185,
+  "moedas": 139,
+  "drops": [
+   {
+    "item": "pedra-lava",
+    "chance": 0.5
+   },
+   {
+    "item": "pocao-vida-g",
+    "chance": 0.05
+   },
+   {
+    "item": "elixir-agilidade",
+    "chance": 0.02
+   },
+   {
+    "item": "elixir-resistencia-elemental",
+    "chance": 0.02
+   }
+  ],
+  "elemento": "fogo"
+ },
+ "golem-lava": {
+  "nome": "Golem de Lava",
+  "emoji": "🌋",
+  "nivel": 27,
+  "area": "vulcao",
+  "chefe": false,
+  "hp": 2641,
+  "atk": 215,
+  "def": 42,
+  "xp": 224,
+  "moedas": 168,
+  "drops": [
+   {
+    "item": "pedra-lava",
+    "chance": 0.6
+   },
+   {
+    "item": "anel-prata",
+    "chance": 0.04
+   },
+   {
+    "item": "elixir-agilidade",
+    "chance": 0.02
+   },
+   {
+    "item": "elixir-resistencia-elemental",
+    "chance": 0.02
+   }
+  ],
+  "elemento": "fogo"
+ },
+ "demonio": {
+  "nome": "Demônio Menor",
+  "emoji": "😈",
+  "nivel": 30,
+  "area": "vulcao",
+  "chefe": false,
+  "hp": 2458,
+  "atk": 282,
+  "def": 36,
+  "xp": 266,
+  "moedas": 200,
+  "drops": [
+   {
+    "item": "pedra-lava",
+    "chance": 0.4
+   },
+   {
+    "item": "pocao-vida-g",
+    "chance": 0.08
+   },
+   {
+    "item": "elixir",
+    "chance": 0.03
+   },
+   {
+    "item": "elixir-agilidade",
+    "chance": 0.02
+   },
+   {
+    "item": "elixir-resistencia-elemental",
+    "chance": 0.02
+   }
+  ],
+  "elemento": "fogo"
+ },
+ "espectro": {
+  "nome": "Espectro Celestial",
+  "emoji": "👤",
+  "nivel": 33,
+  "area": "ruinas",
+  "chefe": false,
+  "hp": 2612,
+  "atk": 309,
+  "def": 36,
+  "xp": 291,
+  "moedas": 219,
+  "drops": [
+   {
+    "item": "essencia-vazio",
+    "chance": 0.4
+   },
+   {
+    "item": "pocao-mana-m",
+    "chance": 0.12
+   },
+   {
+    "item": "elixir-precisao-mortal",
+    "chance": 0.02
+   },
+   {
+    "item": "elixir-reflexos",
+    "chance": 0.02
+   }
+  ],
+  "elemento": "sombra"
+ },
+ "sentinela": {
+  "nome": "Sentinela de Mármore",
+  "emoji": "🗽",
+  "nivel": 38,
+  "area": "ruinas",
+  "chefe": false,
+  "hp": 4958,
+  "atk": 285,
+  "def": 67,
+  "xp": 357,
+  "moedas": 268,
+  "drops": [
+   {
+    "item": "essencia-vazio",
+    "chance": 0.5
+   },
+   {
+    "item": "elixir",
+    "chance": 0.05
+   },
+   {
+    "item": "elixir-precisao-mortal",
+    "chance": 0.02
+   },
+   {
+    "item": "elixir-reflexos",
+    "chance": 0.02
+   }
+  ],
+  "elemento": "terra"
+ },
+ "anjo-caido": {
+  "nome": "Anjo Caído",
+  "emoji": "🪽",
+  "nivel": 42,
+  "area": "ruinas",
+  "chefe": false,
+  "hp": 4701,
+  "atk": 372,
+  "def": 55,
+  "xp": 419,
+  "moedas": 315,
+  "drops": [
+   {
+    "item": "essencia-vazio",
+    "chance": 0.6
+   },
+   {
+    "item": "elixir",
+    "chance": 0.08
+   },
+   {
+    "item": "elixir-precisao-mortal",
+    "chance": 0.02
+   },
+   {
+    "item": "elixir-reflexos",
+    "chance": 0.02
+   }
+  ],
+  "elemento": "sagrado"
+ },
+ "rei-goblin": {
+  "nome": "Rei Goblin",
+  "emoji": "👑",
+  "nivel": 6,
+  "area": "floresta",
+  "chefe": true,
+  "hp": 394,
+  "atk": 60,
+  "def": 7,
+  "xp": 230,
+  "moedas": 210,
+  "drops": [
+   {
+    "item": "coroa-goblin",
+    "chance": 1
+   },
+   {
+    "item": "pocao-vida-m",
+    "chance": 0.5
+   },
+   {
+    "item": "espada-t2",
+    "chance": 0.12
+   },
+   {
+    "item": "cajado-t2",
+    "chance": 0.12
+   },
+   {
+    "item": "arco-t2",
+    "chance": 0.12
+   },
+   {
+    "item": "adaga-t2",
+    "chance": 0.12
+   },
+   {
+    "item": "pocao-sorte",
+    "chance": 0.12
+   }
+  ]
+ },
+ "troll": {
+  "nome": "Troll das Cavernas",
+  "emoji": "🧌",
+  "nivel": 12,
+  "area": "caverna",
+  "chefe": true,
+  "hp": 1197,
+  "atk": 116,
+  "def": 15,
+  "xp": 410,
+  "moedas": 372,
+  "drops": [
+   {
+    "item": "osso",
+    "chance": 1
+   },
+   {
+    "item": "pocao-vida-m",
+    "chance": 0.6
+   },
+   {
+    "item": "anel-prata",
+    "chance": 0.15
+   },
+   {
+    "item": "armadura-t3",
+    "chance": 0.1
+   },
+   {
+    "item": "pocao-destreza",
+    "chance": 0.12
+   }
+  ],
+  "elemento": "terra"
+ },
+ "hidra": {
+  "nome": "Hidra do Pântano",
+  "emoji": "🐉",
+  "nivel": 18,
+  "area": "pantano",
+  "chefe": true,
+  "hp": 2635,
+  "atk": 176,
+  "def": 22,
+  "xp": 590,
+  "moedas": 534,
+  "drops": [
+   {
+    "item": "escama",
+    "chance": 1
+   },
+   {
+    "item": "pocao-vida-g",
+    "chance": 0.4
+   },
+   {
+    "item": "armadura-t4",
+    "chance": 0.1
+   },
+   {
+    "item": "amuleto-sorte",
+    "chance": 0.2
+   },
+   {
+    "item": "pocao-protecao",
+    "chance": 0.12
+   },
+   {
+    "item": "pocao-resistencia-elemental",
+    "chance": 0.12
+   }
+  ],
+  "elemento": "veneno"
+ },
+ "farao": {
+  "nome": "Faraó Amaldiçoado",
+  "emoji": "🏺",
+  "nivel": 25,
+  "area": "deserto",
+  "chefe": true,
+  "hp": 4342,
+  "atk": 223,
+  "def": 30,
+  "xp": 800,
+  "moedas": 723,
+  "drops": [
+   {
+    "item": "bandagem",
+    "chance": 1
+   },
+   {
+    "item": "pocao-vida-g",
+    "chance": 0.5
+   },
+   {
+    "item": "espada-t4",
+    "chance": 0.1
+   },
+   {
+    "item": "cajado-t4",
+    "chance": 0.1
+   },
+   {
+    "item": "arco-t4",
+    "chance": 0.1
+   },
+   {
+    "item": "adaga-t4",
+    "chance": 0.1
+   },
+   {
+    "item": "pocao-resistencia",
+    "chance": 0.12
+   },
+   {
+    "item": "pocao-fortuna",
+    "chance": 0.12
+   }
+  ],
+  "elemento": "sombra"
+ },
+ "dragao": {
+  "nome": "Dragão Rubro",
+  "emoji": "🐲",
+  "nivel": 34,
+  "area": "vulcao",
+  "chefe": true,
+  "hp": 7136,
+  "atk": 269,
+  "def": 41,
+  "xp": 1070,
+  "moedas": 966,
+  "drops": [
+   {
+    "item": "escama-dragao",
+    "chance": 1
+   },
+   {
+    "item": "elixir",
+    "chance": 0.5
+   },
+   {
+    "item": "anel-draconico",
+    "chance": 0.2
+   },
+   {
+    "item": "armadura-t5",
+    "chance": 0.12
+   },
+   {
+    "item": "elixir-agilidade",
+    "chance": 0.12
+   },
+   {
+    "item": "elixir-resistencia-elemental",
+    "chance": 0.12
+   }
+  ],
+  "elemento": "fogo"
+ },
+ "senhor-vazio": {
+  "nome": "Senhor do Vazio",
+  "emoji": "🌌",
+  "nivel": 46,
+  "area": "ruinas",
+  "chefe": true,
+  "hp": 11910,
+  "atk": 307,
+  "def": 56,
+  "xp": 1430,
+  "moedas": 1290,
+  "drops": [
+   {
+    "item": "essencia-vazio",
+    "chance": 1
+   },
+   {
+    "item": "elixir",
+    "chance": 1
+   },
+   {
+    "item": "espada-t5",
+    "chance": 0.12
+   },
+   {
+    "item": "cajado-t5",
+    "chance": 0.12
+   },
+   {
+    "item": "arco-t5",
+    "chance": 0.12
+   },
+   {
+    "item": "adaga-t5",
+    "chance": 0.12
+   },
+   {
+    "item": "elixir-precisao-mortal",
+    "chance": 0.12
+   },
+   {
+    "item": "elixir-reflexos",
+    "chance": 0.12
+   }
+  ],
+  "elemento": "sombra"
+ },
+ "lobo-glacial": {
+  "nome": "Lobo Glacial",
+  "emoji": "🐺",
+  "nivel": 40,
+  "area": "geleira",
+  "chefe": false,
+  "hp": 4300,
+  "atk": 330,
+  "def": 52,
+  "xp": 400,
+  "moedas": 300,
+  "drops": [
+   {
+    "item": "cristal-gelo",
+    "chance": 0.6
+   },
+   {
+    "item": "pocao-vida-g",
+    "chance": 0.08
+   }
+  ],
+  "elemento": "gelo"
+ },
+ "yeti": {
+  "nome": "Yeti Ancião",
+  "emoji": "🦍",
+  "nivel": 42,
+  "area": "geleira",
+  "chefe": false,
+  "hp": 5400,
+  "atk": 345,
+  "def": 55,
+  "xp": 430,
+  "moedas": 320,
+  "drops": [
+   {
+    "item": "cristal-gelo",
+    "chance": 0.6
+   },
+   {
+    "item": "pelo-yeti",
+    "chance": 0.35
+   }
+  ],
+  "elemento": "gelo"
+ },
+ "bruxa-gelo": {
+  "nome": "Bruxa do Inverno",
+  "emoji": "🧙‍♀️",
+  "nivel": 44,
+  "area": "geleira",
+  "chefe": false,
+  "hp": 4600,
+  "atk": 390,
+  "def": 48,
+  "xp": 450,
+  "moedas": 340,
+  "drops": [
+   {
+    "item": "cristal-gelo",
+    "chance": 0.5
+   },
+   {
+    "item": "elixir",
+    "chance": 0.05
+   }
+  ],
+  "elemento": "gelo"
+ },
+ "golem-gelo": {
+  "nome": "Golem de Gelo",
+  "emoji": "🧊",
+  "nivel": 45,
+  "area": "geleira",
+  "chefe": false,
+  "hp": 6200,
+  "atk": 320,
+  "def": 70,
+  "xp": 460,
+  "moedas": 350,
+  "drops": [
+   {
+    "item": "cristal-gelo",
+    "chance": 0.7
+   },
+   {
+    "item": "pelo-yeti",
+    "chance": 0.15
+   }
+  ],
+  "elemento": "gelo"
+ },
+ "titan-gelo": {
+  "nome": "Titã do Gelo",
+  "emoji": "❄️",
+  "nivel": 48,
+  "area": "geleira",
+  "chefe": true,
+  "hp": 13000,
+  "atk": 330,
+  "def": 60,
+  "xp": 1700,
+  "moedas": 1500,
+  "drops": [
+   {
+    "item": "coracao-gelo",
+    "chance": 1
+   },
+   {
+    "item": "elixir",
+    "chance": 1
+   },
+   {
+    "item": "anel-geleira",
+    "chance": 0.15
+   }
+  ],
+  "elemento": "gelo"
+ }
+}

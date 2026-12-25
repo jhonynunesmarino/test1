@@ -1,0 +1,274 @@
+[
+ {
+  "resposta": "elefante",
+  "aceitas": [],
+  "categoria": "Animal",
+  "dicas": [
+   "Sou um animal terrestre enorme.",
+   "Tenho uma tromba longa.",
+   "Tenho presas de marfim e orelhas grandes."
+  ]
+ },
+ {
+  "resposta": "pizza",
+  "aceitas": [],
+  "categoria": "Comida",
+  "dicas": [
+   "Sou uma comida muito popular no mundo todo.",
+   "Nasci na Itália, mas todo mundo adora.",
+   "Sou redonda e tenho queijo por cima."
+  ]
+ },
+ {
+  "resposta": "guarda-chuva",
+  "aceitas": [
+   "guarda chuva",
+   "sombrinha"
+  ],
+  "categoria": "Objeto",
+  "dicas": [
+   "Sou um objeto usado quando o tempo fecha.",
+   "Tenho uma haste e fico aberto.",
+   "Protejo você da chuva."
+  ]
+ },
+ {
+  "resposta": "astronauta",
+  "aceitas": [],
+  "categoria": "Profissão",
+  "dicas": [
+   "Meu trabalho é fora do comum.",
+   "Uso um traje especial e capacete.",
+   "Viajo para o espaço."
+  ]
+ },
+ {
+  "resposta": "banana",
+  "aceitas": [],
+  "categoria": "Fruta",
+  "dicas": [
+   "Sou uma fruta alongada.",
+   "Sou rica em potássio.",
+   "Minha casca é amarela e escorrega."
+  ]
+ },
+ {
+  "resposta": "violao",
+  "aceitas": [
+   "violão"
+  ],
+  "categoria": "Instrumento",
+  "dicas": [
+   "Sou um instrumento musical.",
+   "Tenho cordas e um buraco no meio.",
+   "Fico no colo e você me dedilha."
+  ]
+ },
+ {
+  "resposta": "girafa",
+  "aceitas": [],
+  "categoria": "Animal",
+  "dicas": [
+   "Sou um animal da savana.",
+   "Tenho manchas na pele.",
+   "Tenho o pescoço mais longo do reino animal."
+  ]
+ },
+ {
+  "resposta": "relogio",
+  "aceitas": [
+   "relógio"
+  ],
+  "categoria": "Objeto",
+  "dicas": [
+   "Estou no pulso ou na parede.",
+   "Tenho números e ponteiros.",
+   "Marco as horas."
+  ]
+ },
+ {
+  "resposta": "bombeiro",
+  "aceitas": [],
+  "categoria": "Profissão",
+  "dicas": [
+   "Meu trabalho ajuda muita gente.",
+   "Uso capacete e mangueira.",
+   "Apago incêndios."
+  ]
+ },
+ {
+  "resposta": "melancia",
+  "aceitas": [],
+  "categoria": "Fruta",
+  "dicas": [
+   "Sou uma fruta de verão.",
+   "Sou grande e cheia de água.",
+   "Por fora sou verde, por dentro vermelha com sementes pretas."
+  ]
+ },
+ {
+  "resposta": "pinguim",
+  "aceitas": [],
+  "categoria": "Animal",
+  "dicas": [
+   "Sou uma ave, mas não voo.",
+   "Moro em lugares muito frios.",
+   "Ando todo desengonçado de fraque preto e branco."
+  ]
+ },
+ {
+  "resposta": "bicicleta",
+  "aceitas": [
+   "bike"
+  ],
+  "categoria": "Objeto",
+  "dicas": [
+   "Sou um meio de transporte.",
+   "Não uso gasolina, uso pernas.",
+   "Tenho duas rodas e pedais."
+  ]
+ },
+ {
+  "resposta": "professor",
+  "aceitas": [
+   "professora"
+  ],
+  "categoria": "Profissão",
+  "dicas": [
+   "Muita gente se lembra de mim da infância.",
+   "Trabalho com quadro e giz (ou projetor).",
+   "Eu ensino os alunos."
+  ]
+ },
+ {
+  "resposta": "abacaxi",
+  "aceitas": [],
+  "categoria": "Fruta",
+  "dicas": [
+   "Sou uma fruta tropical.",
+   "Tenho uma coroa de folhas.",
+   "Minha casca é cheia de 'espinhos' e sou ácido e doce."
+  ]
+ },
+ {
+  "resposta": "tartaruga",
+  "aceitas": [],
+  "categoria": "Animal",
+  "dicas": [
+   "Sou calma e vivo muito tempo.",
+   "Ando bem devagar.",
+   "Carrego minha casa nas costas."
+  ]
+ },
+ {
+  "resposta": "espelho",
+  "aceitas": [],
+  "categoria": "Objeto",
+  "dicas": [
+   "Estou em quase toda casa.",
+   "Sou feito de vidro.",
+   "Mostro seu reflexo."
+  ]
+ },
+ {
+  "resposta": "cozinheiro",
+  "aceitas": [
+   "cozinheira",
+   "chef"
+  ],
+  "categoria": "Profissão",
+  "dicas": [
+   "Trabalho com fogo e facas, mas é seguro.",
+   "Uso um chapéu alto às vezes.",
+   "Preparo as refeições."
+  ]
+ },
+ {
+  "resposta": "morango",
+  "aceitas": [],
+  "categoria": "Fruta",
+  "dicas": [
+   "Sou pequeno e delicado.",
+   "Sou vermelho e tenho sementinhas por fora.",
+   "Combino com chantilly."
+  ]
+ },
+ {
+  "resposta": "golfinho",
+  "aceitas": [],
+  "categoria": "Animal",
+  "dicas": [
+   "Sou muito inteligente.",
+   "Moro no mar, mas respiro ar.",
+   "Dou saltos e faço 'clics' e assobios."
+  ]
+ },
+ {
+  "resposta": "telefone",
+  "aceitas": [
+   "celular"
+  ],
+  "categoria": "Objeto",
+  "dicas": [
+   "Você provavelmente está com um agora.",
+   "Ligo pessoas distantes.",
+   "Faço 'trim trim' ou vibro."
+  ]
+ },
+ {
+  "resposta": "medico",
+  "aceitas": [
+   "médico",
+   "medica",
+   "médica"
+  ],
+  "categoria": "Profissão",
+  "dicas": [
+   "Eu uso jaleco branco.",
+   "Trabalho em hospitais e consultórios.",
+   "Cuido da saúde das pessoas."
+  ]
+ },
+ {
+  "resposta": "coruja",
+  "aceitas": [],
+  "categoria": "Animal",
+  "dicas": [
+   "Sou ave noturna.",
+   "Giro a cabeça quase toda.",
+   "Faço 'uuu' e tenho olhos grandes."
+  ]
+ },
+ {
+  "resposta": "lanterna",
+  "aceitas": [],
+  "categoria": "Objeto",
+  "dicas": [
+   "Ajudo no escuro.",
+   "Uso pilhas ou bateria.",
+   "Faço um feixe de luz."
+  ]
+ },
+ {
+  "resposta": "sorvete",
+  "aceitas": [],
+  "categoria": "Comida",
+  "dicas": [
+   "Sou uma sobremesa.",
+   "Derreto no calor.",
+   "Venho em bola, casquinha ou pote e sou gelado."
+  ]
+ },
+ {
+  "resposta": "jardineiro",
+  "aceitas": [
+   "jardineira"
+  ],
+  "categoria": "Profissão",
+  "dicas": [
+   "Trabalho ao ar livre.",
+   "Mexo com terra e sementes.",
+   "Cuido de plantas e flores."
+  ]
+ }
+]

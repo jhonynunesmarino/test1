@@ -1,0 +1,82 @@
+{
+ "lobinho": {
+  "nome": "Lobinho",
+  "emoji": "🐺",
+  "raridade": "comum",
+  "desc": "Ataca ao seu lado.",
+  "bonus": {
+   "atk": 1.2
+  }
+ },
+ "coruja": {
+  "nome": "Coruja Sábia",
+  "emoji": "🦉",
+  "raridade": "comum",
+  "desc": "Amplia sua mana.",
+  "bonus": {
+   "mana": 4
+  }
+ },
+ "tartaruga": {
+  "nome": "Tartaruga de Pedra",
+  "emoji": "🐢",
+  "raridade": "comum",
+  "desc": "Casco resistente.",
+  "bonus": {
+   "def": 0.8,
+   "vida": 3
+  }
+ },
+ "gato-sombra": {
+  "nome": "Gato das Sombras",
+  "emoji": "🐈‍⬛",
+  "raridade": "raro",
+  "desc": "Ágil e traiçoeiro.",
+  "bonus": {
+   "esquiva": 0.004,
+   "crit": 0.002
+  }
+ },
+ "falcao": {
+  "nome": "Falcão Caçador",
+  "emoji": "🦅",
+  "raridade": "raro",
+  "desc": "Mira certeira.",
+  "bonus": {
+   "crit": 0.005,
+   "atk": 1.0
+  }
+ },
+ "golem": {
+  "nome": "Golem Mirim",
+  "emoji": "🗿",
+  "raridade": "raro",
+  "desc": "Protetor robusto.",
+  "bonus": {
+   "def": 1.4,
+   "vida": 6
+  }
+ },
+ "fenix": {
+  "nome": "Fênix",
+  "emoji": "🔥",
+  "raridade": "epico",
+  "desc": "Renasce das cinzas.",
+  "bonus": {
+   "vida": 12,
+   "atk": 1.8,
+   "mana": 3
+  }
+ },
+ "dragaozinho": {
+  "nome": "Dragãozinho",
+  "emoji": "🐲",
+  "raridade": "epico",
+  "desc": "Pequeno, mas feroz.",
+  "bonus": {
+   "atk": 2.6,
+   "def": 1.0,
+   "crit": 0.003
+  }
+ }
+}

@@ -1,0 +1,105 @@
+[
+ {
+  "id": "matar",
+  "tipo": "matar",
+  "texto": "Derrote {meta} monstros",
+  "metas": [
+   3,
+   5,
+   8
+  ],
+  "xpPorMeta": 12,
+  "moedasPorMeta": 10
+ },
+ {
+  "id": "chefe",
+  "tipo": "chefe",
+  "texto": "Derrote {meta} chefe",
+  "metas": [
+   1
+  ],
+  "xpPorMeta": 120,
+  "moedasPorMeta": 100,
+  "nivelMin": 6
+ },
+ {
+  "id": "trabalhar",
+  "tipo": "trabalhar",
+  "texto": "Trabalhe {meta} vez(es)",
+  "metas": [
+   1,
+   2
+  ],
+  "xpPorMeta": 25,
+  "moedasPorMeta": 30
+ },
+ {
+  "id": "explorar",
+  "tipo": "explorar",
+  "texto": "Explore {meta} vez(es)",
+  "metas": [
+   2,
+   3,
+   4
+  ],
+  "xpPorMeta": 20,
+  "moedasPorMeta": 20
+ },
+ {
+  "id": "duelo",
+  "tipo": "duelo",
+  "texto": "Vença {meta} duelo contra outro jogador",
+  "metas": [
+   1
+  ],
+  "xpPorMeta": 80,
+  "moedasPorMeta": 80
+ },
+ {
+  "id": "masmorra",
+  "tipo": "masmorra",
+  "texto": "Complete {meta} masmorra",
+  "metas": [
+   1
+  ],
+  "xpPorMeta": 100,
+  "moedasPorMeta": 100,
+  "nivelMin": 3
+ },
+ {
+  "id": "ganhar",
+  "tipo": "ganhar",
+  "texto": "Ganhe {meta} moedas",
+  "metas": [
+   150,
+   300,
+   500
+  ],
+  "xpPorMeta": 0.08,
+  "moedasPorMeta": 0.25
+ },
+ {
+  "id": "pocao",
+  "tipo": "pocao",
+  "texto": "Use {meta} poção(ões)",
+  "metas": [
+   1,
+   2,
+   3
+  ],
+  "xpPorMeta": 20,
+  "moedasPorMeta": 25
+ },
+ {
+  "id": "habilidade",
+  "tipo": "habilidade",
+  "texto": "Use habilidades {meta} vezes",
+  "metas": [
+   5,
+   10,
+   15
+  ],
+  "xpPorMeta": 6,
+  "moedasPorMeta": 8
+ }
+]

@@ -1,0 +1,395 @@
+{
+ "humano": {
+  "nome": "Humano",
+  "emoji": "🧑",
+  "historia": "Sem a longevidade dos elfos nem a força dos orcs, os humanos sobrevivem por adaptação: aprendem rápido e se encaixam em qualquer ofício.",
+  "desc": "Versátil e equilibrado. Aprende mais rápido, sem fraquezas.",
+  "attrs": {
+   "forca": 1,
+   "inteligencia": 1,
+   "destreza": 1,
+   "vitalidade": 1
+  },
+  "mods": {
+   "xpPct": 0.05
+  },
+  "vantagens": [
+   "+1 em todos os atributos",
+   "+5% de XP em combate"
+  ],
+  "desvantagens": [
+   "Nenhuma especialização"
+  ],
+  "afinidades": [
+   "guerreiro",
+   "paladino",
+   "cavaleiro-arcano",
+   "mago",
+   "ladino"
+  ]
+ },
+ "elfo": {
+  "nome": "Elfo",
+  "emoji": "🧝",
+  "historia": "Filhos das florestas antigas, os elfos treinam a mira desde a infância e enxergam o que os outros perdem.",
+  "desc": "Preciso e ágil, porém frágil.",
+  "attrs": {
+   "destreza": 3,
+   "inteligencia": 1,
+   "vitalidade": -1
+  },
+  "mods": {
+   "crit": 0.02,
+   "precisao": 0.05,
+   "maxVidaPct": -0.01
+  },
+  "vantagens": [
+   "+3 Destreza, +1 Inteligência",
+   "+2% de crítico",
+   "+5% de precisão (ignora defesa)"
+  ],
+  "desvantagens": [
+   "-1 Vitalidade",
+   "-1% de vida máxima"
+  ],
+  "afinidades": [
+   "arqueiro",
+   "ladino",
+   "assassino",
+   "mago",
+   "druida"
+  ]
+ },
+ "elfo-negro": {
+  "nome": "Elfo Negro",
+  "emoji": "🧝‍♂️",
+  "historia": "Exilados das cavernas profundas, os elfos negros fizeram da escuridão uma aliada e da traição, um costume.",
+  "desc": "Esquivo e resistente às trevas, mas com guarda baixa.",
+  "attrs": {
+   "destreza": 2,
+   "inteligencia": 2,
+   "forca": -1
+  },
+  "mods": {
+   "esquiva": 0.03,
+   "resElem": 0.1,
+   "defPct": -0.04
+  },
+  "vantagens": [
+   "+2 Destreza, +2 Inteligência",
+   "+3% de esquiva",
+   "+10% de resistência elemental"
+  ],
+  "desvantagens": [
+   "-1 Força",
+   "-4% de defesa"
+  ],
+  "afinidades": [
+   "assassino",
+   "ladino",
+   "necromante",
+   "mago",
+   "arqueiro"
+  ]
+ },
+ "anao": {
+  "nome": "Anão",
+  "emoji": "🧔",
+  "historia": "Forjados nas montanhas, os anões constroem fortalezas e aguentam qualquer pancada sem reclamar (muito).",
+  "desc": "Defensivo e durável, mas lento.",
+  "attrs": {
+   "vitalidade": 3,
+   "forca": 1,
+   "destreza": -2
+  },
+  "mods": {
+   "defPct": 0.06,
+   "reducao": 0.03,
+   "esquiva": -0.02
+  },
+  "vantagens": [
+   "+3 Vitalidade, +1 Força",
+   "+6% de defesa",
+   "-3% de dano recebido"
+  ],
+  "desvantagens": [
+   "-2 Destreza",
+   "-2% de esquiva"
+  ],
+  "afinidades": [
+   "guerreiro",
+   "paladino",
+   "berserker",
+   "monge",
+   "cavaleiro-arcano"
+  ]
+ },
+ "orc": {
+  "nome": "Orc",
+  "emoji": "👹",
+  "historia": "Guerreiros de clãs rivais, os orcs medem o valor de alguém pelo tamanho das cicatrizes.",
+  "desc": "Brutal no ataque, ruim com magia.",
+  "attrs": {
+   "forca": 3,
+   "vitalidade": 1,
+   "inteligencia": -2
+  },
+  "mods": {
+   "atkPct": 0.05,
+   "critDano": 0.1,
+   "maxManaPct": -0.1
+  },
+  "vantagens": [
+   "+3 Força, +1 Vitalidade",
+   "+5% de ataque",
+   "+10% de dano crítico"
+  ],
+  "desvantagens": [
+   "-2 Inteligência",
+   "-10% de mana máxima"
+  ],
+  "afinidades": [
+   "berserker",
+   "guerreiro",
+   "paladino",
+   "monge",
+   "assassino"
+  ]
+ },
+ "demonio": {
+  "nome": "Demônio",
+  "emoji": "😈",
+  "historia": "Nascidos de pactos esquecidos, os demônios carregam chamas e sombras na pele, e uma sede de poder difícil de esconder.",
+  "desc": "Dano crítico alto e resistência a fogo e sombra, mas pele fina.",
+  "attrs": {
+   "forca": 1,
+   "inteligencia": 2,
+   "destreza": 1,
+   "vitalidade": -1
+  },
+  "mods": {
+   "critDano": 0.15,
+   "resElem": 0.12,
+   "defPct": -0.05
+  },
+  "vantagens": [
+   "+2 Inteligência, +1 Força, +1 Destreza",
+   "+15% de dano crítico",
+   "+12% de resistência elemental"
+  ],
+  "desvantagens": [
+   "-1 Vitalidade",
+   "-5% de defesa"
+  ],
+  "afinidades": [
+   "necromante",
+   "mago",
+   "assassino",
+   "invocador",
+   "berserker"
+  ]
+ },
+ "vampiro": {
+  "nome": "Vampiro",
+  "emoji": "🧛",
+  "historia": "Imortais que se alimentam do que resta dos outros. A noite lhes devolve a vida; o sol e a fé, nem tanto.",
+  "desc": "Regenera sozinho em combate, mas é vulnerável ao sagrado.",
+  "attrs": {
+   "forca": 1,
+   "destreza": 2,
+   "inteligencia": 1,
+   "vitalidade": -1
+  },
+  "mods": {
+   "regenPct": 0.012,
+   "crit": 0.01,
+   "resElem": -0.05
+  },
+  "vantagens": [
+   "+2 Destreza, +1 Força, +1 Inteligência",
+   "Regenera 1,2% da vida por turno",
+   "+1% de crítico"
+  ],
+  "desvantagens": [
+   "-1 Vitalidade",
+   "-5% de resistência elemental"
+  ],
+  "afinidades": [
+   "assassino",
+   "necromante",
+   "ladino",
+   "berserker",
+   "cavaleiro-arcano"
+  ]
+ },
+ "draconiano": {
+  "nome": "Draconiano",
+  "emoji": "🐲",
+  "historia": "Descendentes de dragões, com escamas, fôlego de fogo e orgulho de sobra.",
+  "desc": "Forte e resistente a elementos, porém pesado.",
+  "attrs": {
+   "forca": 2,
+   "vitalidade": 2,
+   "destreza": -1,
+   "inteligencia": -1
+  },
+  "mods": {
+   "resElem": 0.12,
+   "atkPct": 0.03,
+   "esquiva": -0.02
+  },
+  "vantagens": [
+   "+2 Força, +2 Vitalidade",
+   "+12% de resistência elemental",
+   "+3% de ataque"
+  ],
+  "desvantagens": [
+   "-1 Destreza, -1 Inteligência",
+   "-2% de esquiva"
+  ],
+  "afinidades": [
+   "guerreiro",
+   "paladino",
+   "cavaleiro-arcano",
+   "berserker",
+   "invocador"
+  ]
+ },
+ "fada": {
+  "nome": "Fada",
+  "emoji": "🧚",
+  "historia": "Pequenas, caprichosas e sortudas demais. A magia corre por elas como o vento por uma janela aberta.",
+  "desc": "Mágica, sortuda e escorregadia, mas muito frágil.",
+  "attrs": {
+   "inteligencia": 3,
+   "destreza": 2,
+   "vitalidade": -2,
+   "forca": -1
+  },
+  "mods": {
+   "esquiva": 0.04,
+   "sorte": 0.05,
+   "controle": 0.08,
+   "maxVidaPct": -0.03,
+   "defPct": -0.02
+  },
+  "vantagens": [
+   "+3 Inteligência, +2 Destreza",
+   "+4% de esquiva, +5% de sorte",
+   "-8% de custo de mana"
+  ],
+  "desvantagens": [
+   "-2 Vitalidade, -1 Força",
+   "-3% de vida máxima, -2% de defesa"
+  ],
+  "afinidades": [
+   "mago",
+   "druida",
+   "invocador",
+   "arqueiro",
+   "monge"
+  ]
+ },
+ "meio-fera": {
+  "nome": "Meio-Fera",
+  "emoji": "🐺",
+  "historia": "Metade gente, metade animal, em casa tanto nas cidades quanto no mato. Os instintos nunca falham.",
+  "desc": "Veloz e de recuperação rápida, mas pouco mágico.",
+  "attrs": {
+   "forca": 1,
+   "destreza": 2,
+   "vitalidade": 1,
+   "inteligencia": -2
+  },
+  "mods": {
+   "velocidade": 0.04,
+   "regenPct": 0.006,
+   "crit": 0.01,
+   "maxManaPct": -0.08
+  },
+  "vantagens": [
+   "+2 Destreza, +1 Força, +1 Vitalidade",
+   "+4% de chance de o inimigo perder o turno",
+   "Regenera 0,6% da vida por turno"
+  ],
+  "desvantagens": [
+   "-2 Inteligência",
+   "-8% de mana máxima"
+  ],
+  "afinidades": [
+   "druida",
+   "monge",
+   "arqueiro",
+   "ladino",
+   "berserker"
+  ]
+ },
+ "morto-vivo": {
+  "nome": "Morto-vivo",
+  "emoji": "💀",
+  "historia": "Voltaram do túmulo por teimosia ou por um favor sombrio. A morte já passou por eles uma vez; não se impressionam.",
+  "desc": "Aguenta dano e elementos, aprende devagar.",
+  "attrs": {
+   "vitalidade": 2,
+   "inteligencia": 1,
+   "forca": 1,
+   "destreza": -1
+  },
+  "mods": {
+   "resElem": 0.15,
+   "reducao": 0.04,
+   "xpPct": -0.05,
+   "sorte": -0.02
+  },
+  "vantagens": [
+   "+2 Vitalidade, +1 Inteligência, +1 Força",
+   "+15% de resistência elemental",
+   "-4% de dano recebido"
+  ],
+  "desvantagens": [
+   "-1 Destreza",
+   "-5% de XP, -2% de sorte"
+  ],
+  "afinidades": [
+   "necromante",
+   "guerreiro",
+   "paladino",
+   "invocador",
+   "cavaleiro-arcano"
+  ]
+ },
+ "celestial": {
+  "nome": "Celestial",
+  "emoji": "😇",
+  "historia": "Tocados por uma luz que não pediram, os celestiais protegem mais do que atacam e raramente erram em ter fé.",
+  "desc": "Abençoado: regenera, resiste e tem sorte, mas bate pouco.",
+  "attrs": {
+   "inteligencia": 2,
+   "vitalidade": 1,
+   "forca": -1
+  },
+  "mods": {
+   "regenPct": 0.01,
+   "resElem": 0.1,
+   "sorte": 0.03,
+   "atkPct": -0.03,
+   "crit": -0.01
+  },
+  "vantagens": [
+   "+2 Inteligência, +1 Vitalidade",
+   "Regenera 1% da vida por turno",
+   "+10% de resistência elemental, +3% de sorte"
+  ],
+  "desvantagens": [
+   "-1 Força",
+   "-3% de ataque, -1% de crítico"
+  ],
+  "afinidades": [
+   "paladino",
+   "monge",
+   "mago",
+   "druida",
+   "invocador"
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "floresta": {
+  "nome": "Floresta Sussurrante",
+  "emoji": "🌲",
+  "nivelMin": 1,
+  "chefe": "rei-goblin",
+  "desc": "Criaturas fracas, ideal para começar."
+ },
+ "caverna": {
+  "nome": "Cavernas Sombrias",
+  "emoji": "🕳️",
+  "nivelMin": 5,
+  "chefe": "troll",
+  "desc": "Escuro, úmido e cheio de ossos."
+ },
+ "pantano": {
+  "nome": "Pântano Maldito",
+  "emoji": "🐊",
+  "nivelMin": 10,
+  "chefe": "hidra",
+  "desc": "Veneno e magia sombria."
+ },
+ "deserto": {
+  "nome": "Deserto Ancestral",
+  "emoji": "🏜️",
+  "nivelMin": 16,
+  "chefe": "farao",
+  "desc": "Tumbas esquecidas sob a areia."
+ },
+ "vulcao": {
+  "nome": "Montanha Vulcânica",
+  "emoji": "🌋",
+  "nivelMin": 23,
+  "chefe": "dragao",
+  "desc": "Calor extremo e criaturas de fogo."
+ },
+ "ruinas": {
+  "nome": "Ruínas Celestiais",
+  "emoji": "🏛️",
+  "nivelMin": 32,
+  "chefe": "senhor-vazio",
+  "desc": "O desafio final para lendas."
+ },
+ "geleira": {
+  "nome": "Geleira Eterna",
+  "emoji": "🏔️",
+  "nivelMin": 40,
+  "chefe": "titan-gelo",
+  "desc": "Frio cortante e criaturas antigas presas no gelo."
+ }
+}
