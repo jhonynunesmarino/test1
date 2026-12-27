@@ -31,3 +31,13 @@
 
 ## 2.0 / 1.0
 - Versões iniciais do painel e estrutura de organização/treino.
+
+
+## 4.1 — 27/12/2026
+- Editor HUD: grade com snap, alinhamento, bloqueio individual, restauração e até 12 layouts nomeados.
+- Mira e reflexo: quatro níveis de dificuldade; tamanho do alvo e janela de espera ajustados por nível.
+- Histórico local: precisão por sessão, reação média, melhor precisão, média geral e melhor tempo de reflexo.
+- Android: alvos de toque maiores, touch-action apropriado, layout responsivo e Pointer Events.
+- Diagnóstico: separação entre medições reais da interface, estimativas do navegador e recursos não expostos (temperatura/RAM livre). FPS do jogo não é inferido.
+- Compatibilidade: chave painelFreeFire_v2 e schema principal v5 mantidos; campos novos são aditivos.
+- Segurança: painel independente, sem integração invasiva com o jogo.

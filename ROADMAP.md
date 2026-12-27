@@ -33,3 +33,21 @@
 - Não incluir trapaças, injeção, bypass de anti-cheat, aimbot, wallhack ou manipulação de partidas.
 - Não inventar telemetria nem prometer ganhos de FPS.
 - Manter backup/exportação local e transparência sobre limites do navegador.
+
+
+## 4.1 — entregue
+- [x] Editor HUD com grade, alinhamento, bloqueio, restauração e layouts nomeados.
+- [x] Dificuldades e histórico local para mira/reflexo.
+- [x] Interação por toque e responsividade Android.
+- [x] Diagnóstico real, estimado e indisponível.
+
+## Próximas versões
+- 4.2: testes automatizados de interface e validação em aparelhos Android de diferentes dimensões.
+- 4.3: acessibilidade, navegação por teclado e exportação seletiva do histórico.
+- 5.0: avaliar PWA completa com manifesto e service worker externos, preservando o modo de arquivo único.
+
+## Validação recomendada
+- Testar navegação em Chrome Android e desktop.
+- Testar arraste, bloqueio, snap, salvar/carregar/excluir layout e restaurar padrão.
+- Executar os quatro níveis de mira e reflexo; recarregar a página e confirmar persistência.
+- Confirmar que recursos não expostos permaneçam indisponíveis, sem valores inventados.

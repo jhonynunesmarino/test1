@@ -1,46 +1,29 @@
-# Painel Free Fire
+# FF TIGER PANEL 4.1
 
-Painel web (MVP) para organizar sensibilidade, HUD, treino diário e desempenho no Free Fire.
+Painel independente para organização, treino e análise pessoal relacionados ao Free Fire. É uma página web local e não se conecta ao jogo.
 
-- Arquivo principal: `index.html` (HTML/CSS/JS em um arquivo só, sem dependências)
-- Dados salvos no navegador do aparelho (`localStorage`): sensibilidade, DPI, HUD, treino do dia e histórico de partidas
-- Registro no banco de projetos: projeto #1 em `~/workspace/projetos/projetos.db`
-- Memória do projeto: `~/workspace/MUSE/PROJECTS/painel-free-fire.md`
+## Recursos
+- Mantém os perfis de sensibilidade, HUD demonstrativo e ferramentas de organização da versão 4.0.
+- Editor HUD com grade de 5%, alinhamento, bloqueio individual, restauração do padrão e até 12 layouts nomeados.
+- Exercícios independentes de mira e reflexo com quatro níveis de dificuldade.
+- Histórico local, melhor precisão, reação média e melhor tempo de reflexo.
+- Diagnóstico distinguindo medições reais da página, estimativas do navegador e recursos indisponíveis.
+- Compatibilidade com os dados existentes (chave painelFreeFire_v2); histórico 4.1 é aditivo.
 
-## Escopo
+## Como usar
+1. Abra index.html em um navegador moderno.
+2. No editor HUD, arraste os controles demonstrativos, selecione um para travar/destravar e salve layouts nomeados.
+3. Em mira e reflexo, escolha a dificuldade e execute os exercícios.
+4. O histórico fica no armazenamento local do navegador. Exporte um backup antes de limpar os dados do navegador.
 
-Painel legítimo de organização e treino. Não modifica o jogo, não injeta código, não usa trapaças nem contorna proteções — isso colocaria a conta em risco de banimento.
+## Android
+Abra no Chrome ou navegador compatível. Os controles têm áreas de toque maiores e o editor usa Pointer Events. Para melhor persistência, mantenha os dados do site e evite navegação anônima.
 
-## Próximos passos possíveis
+## Diagnóstico e privacidade
+O FPS é medido na interface deste painel, não no Free Fire. Informações de memória e núcleos são estimativas/reportes do navegador. Temperatura e RAM livre podem não ser disponibilizadas. Exercícios e resultados são locais.
 
-- Ajustar presets de sensibilidade ao aparelho da Ivanilde
-- Publicar (GitHub Pages ou similar) com aprovação dela
-- Adicionar registro de dano, personagem/pet favorito e metas semanais
+## Segurança
+Este projeto não modifica o Free Fire, não injeta código no jogo, não contorna anti-cheat e não inclui aimbot, wallhack ou automação de partidas. O HUD é uma representação visual independente.
 
-## Versão 2.0 (2026-12-27)
-
-Código programado pelo ChatGPT a pedido da Ivanilde, revisado e testado pela Muse (HTML válido, sintaxe JS verificada, sem dependências externas e sem funções de trapaça). Novidades: dashboard, metas semanais, dano por partida, editar/excluir partidas, gráfico das últimas 12 partidas, cronômetro de treino e exportar/importar configuração em JSON. Backup da v1 em `~/workspace/MUSE/BACKUPS/2026-12-27-painel-free-fire-v1.html`.
-
-## Versão 3.0 (2026-12-27)
-
-Programada pelo ChatGPT, revisada/testada/integrada pela Muse. Novidades: tema claro/escuro, favoritos (personagem/pet/habilidade), metas diárias, lembrete de treino, busca/filtro de histórico, estatísticas por modo (BR, Contra Squad, Lone Wolf) e acessibilidade. Dados da 2.0 migram automaticamente. Histórico em CHANGELOG.md e próximos passos em ROADMAP.md. Backup da v2 em `~/workspace/MUSE/BACKUPS/2026-12-27-painel-free-fire-v2.html`.
-
-## Versão 3.1 (2026-12-27)
-
-Confiabilidade e análise: validação de importação com relatório de conflitos, filtros por kills/dano e ordenação, comparação semanal/mensal, exportação CSV e autoteste embutido. Backup da v3 em `~/workspace/MUSE/BACKUPS/2026-12-27-painel-free-fire-v3.html`.
-
-## Versão 3.2 (2026-12-27)
-
-Experiência de treino: rotinas editáveis, histórico de sessões do cronômetro, lembretes por dias da semana com adiar, gráficos por período e acessibilidade ampliada. Backup da v3.1 em `~/workspace/MUSE/BACKUPS/2026-12-27-painel-free-fire-v3.1.html`.
-
-## Versão 3.3 (2026-12-27)
-
-Portabilidade e backup local com versões, restauração assistida, avisos de backup e preparação PWA em arquivo único. Backup da v3.2 em `~/workspace/MUSE/BACKUPS/2026-12-27-painel-free-fire-v3.2.html`.
-
-## FF TIGER PANEL (encomendado em 2026-12-27)
-
-Redesign profissional vermelho/preto/neon com dashboard, sensibilidade, editor visual de HUD 2/3/4 dedos, treinamento independente e otimização com monitoramento real do navegador, sem modificar o jogo e sem trapaças.
-
-## Versão 4.0 — FF TIGER PANEL (2026-12-27)
-
-Redesign vermelho/preto/branco com neon, tigre em SVG, menu lateral, tela de carregamento, som opcional, perfis de sensibilidade, editor visual de HUD 2/3/4 dedos, treino de mira/reflexo/movimentação e diagnóstico honesto com dados reais do navegador. Backup da v3.3 em `~/workspace/MUSE/BACKUPS/2026-12-27-painel-free-fire-v3.3.html`.
+## Compatibilidade
+A chave painelFreeFire_v2 e o schema principal versão 5 foram mantidos. Novas propriedades são opcionais e aditivas.
