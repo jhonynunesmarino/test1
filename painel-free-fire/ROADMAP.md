@@ -1,48 +1,35 @@
-# Roadmap — Painel Free Fire
+# ROADMAP — FF TIGER PANEL
 
-## 3.1 — Confiabilidade e análise
-**Status: concluída**
-- [x] Validação detalhada de importação e relatório de conflitos.
-- [x] Filtros por intervalo de kills/dano e ordenação do histórico.
-- [x] Comparação semanal e mensal.
-- [x] Exportação CSV.
-- [x] Autotestes básicos.
+## Estado atual
 
-## 3.2 — Experiência de treino
-**Status: concluída**
-- [x] Rotinas de treino editáveis.
-- [x] Histórico de sessões do cronômetro.
-- [x] Lembretes por dias da semana e adiamento.
-- [x] Gráficos por período.
-- [x] Navegação por teclado e suporte a leitores de tela.
-
-## 3.3 — Portabilidade e backup local
-**Status: concluída**
-- [x] Backup automático local versionado, últimas 5 cópias com data/hora.
-- [x] Restauração assistida com confirmação e relatório do que será substituído.
-- [x] Avisos de armazenamento grande ou backup JSON externo antigo/ausente.
-- [x] Preparação PWA em arquivo único: metadados, ícone embutido, manifesto e instruções de instalação.
-- [x] Sincronização externa mantida fora do escopo por exigir consentimento específico.
+- [x] **4.0 — Redesign FF TIGER PANEL**: identidade visual, módulos de treino, telemetria honesta e manutenção de compatibilidade.
+- [x] **3.3 — Portabilidade e backup local**.
+- [x] **3.2 — Rotinas, sessões, lembretes e gráficos**.
+- [x] **3.1 — Importação robusta, filtros e CSV**.
 
 ## Próximas versões
 
-### 3.4 — PWA instalável e offline
-**Status: planejada**
-- [ ] Separar `manifest.webmanifest` e `service-worker.js` para instalação PWA e cache offline real.
-- [ ] Definir estratégia de atualização e limpeza de cache.
-- [ ] Testar instalação em Android, iOS e desktop por HTTPS.
-- [ ] Incluir orientação para hospedagem estática segura.
+### 4.1 — Refinamento de treino e HUD
+- [ ] Presets de layout HUD editáveis por perfil, com comparação lado a lado.
+- [ ] Mais exercícios configuráveis e histórico de resultados de treino.
+- [ ] Ajustes de acessibilidade, foco e navegação por teclado nos novos módulos.
+- [ ] Testes automatizados de interação em navegador móvel e desktop.
 
-### 3.5 — Integridade e recuperação avançada
-**Status: planejada**
-- [ ] Verificação de integridade dos backups com checksum.
-- [ ] Exportação/importação seletiva por categoria (partidas, rotinas, sessões, configurações).
-- [ ] Pré-visualização detalhada de restauração e opção de mesclar históricos sem duplicar IDs.
-- [ ] Ferramenta de diagnóstico de quota e espaço disponível no navegador.
+### 4.2 — Diagnóstico e desempenho
+- [ ] Histórico opcional de FPS da interface (somente após consentimento).
+- [ ] Diagnóstico de compatibilidade de APIs por navegador.
+- [ ] Otimização de renderização e teste em dispositivos de baixo desempenho.
+- [ ] Não inferir temperatura, RAM livre ou FPS do jogo sem API legítima e disponível.
 
-### 3.6 — Privacidade e portabilidade
-**Status: planejada**
-- [ ] Página de privacidade e inventário dos dados armazenados localmente.
-- [ ] Exportação completa em pacote documentado e formato CSV por categoria.
-- [ ] Migrações versionadas com testes de regressão para cada versão de esquema.
-- [ ] Sincronização remota somente se houver decisão futura, provedor definido e consentimento explícito, granular e revogável.
+### 4.3 — PWA e portabilidade
+- [ ] Manifesto e service worker externos para instalação/offline confiável via HTTPS.
+- [ ] Política de cache e atualização com recuperação em caso de falha.
+- [ ] Ícones PNG adicionais para compatibilidade ampliada.
+- [ ] Sincronização remota somente se for decidida explicitamente, com consentimento granular e revogável.
+
+## Princípios permanentes
+- Preservar `painelFreeFire_v2` e oferecer migração compatível antes de qualquer alteração estrutural.
+- Não modificar arquivos ou processos do Free Fire.
+- Não incluir trapaças, injeção, bypass de anti-cheat, aimbot, wallhack ou manipulação de partidas.
+- Não inventar telemetria nem prometer ganhos de FPS.
+- Manter backup/exportação local e transparência sobre limites do navegador.

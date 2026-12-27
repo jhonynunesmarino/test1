@@ -40,3 +40,7 @@ Portabilidade e backup local com versões, restauração assistida, avisos de ba
 ## FF TIGER PANEL (encomendado em 2026-12-27)
 
 Redesign profissional vermelho/preto/neon com dashboard, sensibilidade, editor visual de HUD 2/3/4 dedos, treinamento independente e otimização com monitoramento real do navegador, sem modificar o jogo e sem trapaças.
+
+## Versão 4.0 — FF TIGER PANEL (2026-12-27)
+
+Redesign vermelho/preto/branco com neon, tigre em SVG, menu lateral, tela de carregamento, som opcional, perfis de sensibilidade, editor visual de HUD 2/3/4 dedos, treino de mira/reflexo/movimentação e diagnóstico honesto com dados reais do navegador. Backup da v3.3 em `~/workspace/MUSE/BACKUPS/2026-12-27-painel-free-fire-v3.3.html`.
