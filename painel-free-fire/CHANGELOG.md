@@ -33,3 +33,14 @@
 - Melhorias de acessibilidade: foco visível, contraste reforçado, rótulos associados e alvos de toque maiores.
 - Migração compatível com dados 2.0: a chave `painelFreeFire_v2` e os campos existentes são preservados; partidas antigas sem modo são classificadas como BR.
 - Backup JSON passa a incluir os novos campos da versão 3.0.
+
+
+## 3.1 — Confiabilidade e análise
+- Validação de backups JSON antes da substituição dos dados, com relatório de erros, conflitos, avisos, partidas aceitas e registros ignorados.
+- Detecção de registros inválidos, datas e métricas não numéricas, IDs duplicados e IDs já presentes no histórico local; normalização de valores fora dos limites.
+- Filtros de histórico por intervalo mínimo/máximo de kills e dano, mantendo busca, modo, resultado e datas.
+- Ordenação por data, kills, dano e resultado.
+- Comparação da semana atual com a anterior e do mês atual com o anterior, exibindo diferenças absolutas e percentuais para partidas, kills médias, dano médio e Top 10.
+- Exportação CSV do histórico filtrado e ordenado, com cabeçalho UTF-8 e separador compatível com planilhas em português.
+- Autotestes acessíveis pela interface para migração de partidas antigas, estatísticas, filtros por intervalo e ordenação; resultado passa/falha exibido na tela.
+- Versão interna de dados atualizada para 4, preservando a chave `painelFreeFire_v2` e a migração dos registros legados.

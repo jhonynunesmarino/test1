@@ -1,11 +1,12 @@
 # Roadmap — Próximas versões
 
-## 3.1 — Confiabilidade e análise (maior impacto)
-- Validação mais detalhada de importação e relatório de conflitos.
-- Filtros adicionais por intervalo de kills/dano e ordenação de colunas.
-- Comparação semanal e mensal com indicadores de variação.
-- Exportação de histórico em CSV.
-- Testes automatizados básicos para migração, estatísticas e filtros.
+## 3.1 — Confiabilidade e análise
+**Status: concluída**
+- [x] Validação mais detalhada de importação e relatório de conflitos.
+- [x] Filtros adicionais por intervalo de kills/dano e ordenação do histórico.
+- [x] Comparação semanal e mensal com indicadores de variação.
+- [x] Exportação de histórico em CSV.
+- [x] Testes automatizados básicos para migração, estatísticas e filtros.
 
 ## 3.2 — Experiência de treino
 - Modelos de rotina de treino editáveis.

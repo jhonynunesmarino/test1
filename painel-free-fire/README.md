@@ -24,3 +24,7 @@ Código programado pelo ChatGPT a pedido da Ivanilde, revisado e testado pela Mu
 ## Versão 3.0 (2026-12-27)
 
 Programada pelo ChatGPT, revisada/testada/integrada pela Muse. Novidades: tema claro/escuro, favoritos (personagem/pet/habilidade), metas diárias, lembrete de treino, busca/filtro de histórico, estatísticas por modo (BR, Contra Squad, Lone Wolf) e acessibilidade. Dados da 2.0 migram automaticamente. Histórico em CHANGELOG.md e próximos passos em ROADMAP.md. Backup da v2 em `~/workspace/MUSE/BACKUPS/2026-12-27-painel-free-fire-v2.html`.
+
+## Versão 3.1 (2026-12-27)
+
+Confiabilidade e análise: validação de importação com relatório de conflitos, filtros por kills/dano e ordenação, comparação semanal/mensal, exportação CSV e autoteste embutido. Backup da v3 em `~/workspace/MUSE/BACKUPS/2026-12-27-painel-free-fire-v3.html`.
