@@ -20,3 +20,7 @@ Painel legítimo de organização e treino. Não modifica o jogo, não injeta c�
 ## Versão 2.0 (2026-12-27)
 
 Código programado pelo ChatGPT a pedido da Ivanilde, revisado e testado pela Muse (HTML válido, sintaxe JS verificada, sem dependências externas e sem funções de trapaça). Novidades: dashboard, metas semanais, dano por partida, editar/excluir partidas, gráfico das últimas 12 partidas, cronômetro de treino e exportar/importar configuração em JSON. Backup da v1 em `~/workspace/MUSE/BACKUPS/2026-12-27-painel-free-fire-v1.html`.
+
+## Versão 3.0 (2026-12-27)
+
+Programada pelo ChatGPT, revisada/testada/integrada pela Muse. Novidades: tema claro/escuro, favoritos (personagem/pet/habilidade), metas diárias, lembrete de treino, busca/filtro de histórico, estatísticas por modo (BR, Contra Squad, Lone Wolf) e acessibilidade. Dados da 2.0 migram automaticamente. Histórico em CHANGELOG.md e próximos passos em ROADMAP.md. Backup da v2 em `~/workspace/MUSE/BACKUPS/2026-12-27-painel-free-fire-v2.html`.
