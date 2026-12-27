@@ -34,7 +34,6 @@
 - Migração compatível com dados 2.0: a chave `painelFreeFire_v2` e os campos existentes são preservados; partidas antigas sem modo são classificadas como BR.
 - Backup JSON passa a incluir os novos campos da versão 3.0.
 
-
 ## 3.1 — Confiabilidade e análise
 - Validação de backups JSON antes da substituição dos dados, com relatório de erros, conflitos, avisos, partidas aceitas e registros ignorados.
 - Detecção de registros inválidos, datas e métricas não numéricas, IDs duplicados e IDs já presentes no histórico local; normalização de valores fora dos limites.
@@ -44,3 +43,12 @@
 - Exportação CSV do histórico filtrado e ordenado, com cabeçalho UTF-8 e separador compatível com planilhas em português.
 - Autotestes acessíveis pela interface para migração de partidas antigas, estatísticas, filtros por intervalo e ordenação; resultado passa/falha exibido na tela.
 - Versão interna de dados atualizada para 4, preservando a chave `painelFreeFire_v2` e a migração dos registros legados.
+
+## 3.2 — Experiência de treino
+- Modelos de rotina editáveis: criar, editar, excluir e aplicar sequências de exercícios ao checklist diário.
+- Histórico de sessões do cronômetro com data, duração e observações; registro automático ao concluir ou registro manual de uma sessão parcial.
+- Lembretes configuráveis por dia da semana, com opção de adiar o aviso por 15 minutos.
+- Gráficos por período para dano médio, kills médias e percentual de Top 10, além da evolução de kills e comparações semanais/mensais existentes.
+- Navegação da barra lateral por teclado (setas, Home e End), link para pular ao conteúdo, indicação da página atual e regiões de anúncio para leitores de tela.
+- Mantida a compatibilidade com `painelFreeFire_v2`; os dados existentes da 3.1 são migrados e os novos campos de rotina/sessões são adicionados sem apagar partidas, metas ou configurações.
+- Versão interna do esquema de dados atualizada para 5; exportação/importação JSON passa a transportar rotinas e sessões.

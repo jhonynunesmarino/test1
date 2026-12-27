@@ -28,3 +28,7 @@ Programada pelo ChatGPT, revisada/testada/integrada pela Muse. Novidades: tema c
 ## Versão 3.1 (2026-12-27)
 
 Confiabilidade e análise: validação de importação com relatório de conflitos, filtros por kills/dano e ordenação, comparação semanal/mensal, exportação CSV e autoteste embutido. Backup da v3 em `~/workspace/MUSE/BACKUPS/2026-12-27-painel-free-fire-v3.html`.
+
+## Versão 3.2 (2026-12-27)
+
+Experiência de treino: rotinas editáveis, histórico de sessões do cronômetro, lembretes por dias da semana com adiar, gráficos por período e acessibilidade ampliada. Backup da v3.1 em `~/workspace/MUSE/BACKUPS/2026-12-27-painel-free-fire-v3.1.html`.
