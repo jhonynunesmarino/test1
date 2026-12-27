@@ -32,3 +32,11 @@ Confiabilidade e análise: validação de importação com relatório de conflit
 ## Versão 3.2 (2026-12-27)
 
 Experiência de treino: rotinas editáveis, histórico de sessões do cronômetro, lembretes por dias da semana com adiar, gráficos por período e acessibilidade ampliada. Backup da v3.1 em `~/workspace/MUSE/BACKUPS/2026-12-27-painel-free-fire-v3.1.html`.
+
+## Versão 3.3 (2026-12-27)
+
+Portabilidade e backup local com versões, restauração assistida, avisos de backup e preparação PWA em arquivo único. Backup da v3.2 em `~/workspace/MUSE/BACKUPS/2026-12-27-painel-free-fire-v3.2.html`.
+
+## FF TIGER PANEL (encomendado em 2026-12-27)
+
+Redesign profissional vermelho/preto/neon com dashboard, sensibilidade, editor visual de HUD 2/3/4 dedos, treinamento independente e otimização com monitoramento real do navegador, sem modificar o jogo e sem trapaças.
