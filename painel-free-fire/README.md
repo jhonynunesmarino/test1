@@ -1,0 +1,22 @@
+# Painel Free Fire
+
+Painel web (MVP) para organizar sensibilidade, HUD, treino diário e desempenho no Free Fire.
+
+- Arquivo principal: `index.html` (HTML/CSS/JS em um arquivo só, sem dependências)
+- Dados salvos no navegador do aparelho (`localStorage`): sensibilidade, DPI, HUD, treino do dia e histórico de partidas
+- Registro no banco de projetos: projeto #1 em `~/workspace/projetos/projetos.db`
+- Memória do projeto: `~/workspace/MUSE/PROJECTS/painel-free-fire.md`
+
+## Escopo
+
+Painel legítimo de organização e treino. Não modifica o jogo, não injeta código, não usa trapaças nem contorna proteções — isso colocaria a conta em risco de banimento.
+
+## Próximos passos possíveis
+
+- Ajustar presets de sensibilidade ao aparelho da Ivanilde
+- Publicar (GitHub Pages ou similar) com aprovação dela
+- Adicionar registro de dano, personagem/pet favorito e metas semanais
+
+## Versão 2.0 (2026-12-27)
+
+Código programado pelo ChatGPT a pedido da Ivanilde, revisado e testado pela Muse (HTML válido, sintaxe JS verificada, sem dependências externas e sem funções de trapaça). Novidades: dashboard, metas semanais, dano por partida, editar/excluir partidas, gráfico das últimas 12 partidas, cronômetro de treino e exportar/importar configuração em JSON. Backup da v1 em `~/workspace/MUSE/BACKUPS/2026-12-27-painel-free-fire-v1.html`.
