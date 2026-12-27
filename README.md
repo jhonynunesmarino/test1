@@ -1,29 +1,32 @@
-# FF TIGER PANEL 4.1
+# FF TIGER PANEL 5.0 PREMIUM
 
-Painel independente para organização, treino e análise pessoal relacionados ao Free Fire. É uma página web local e não se conecta ao jogo.
+Painel web independente de coaching, treino, sensibilidade, HUD e análise pessoal para Free Fire. A proposta premium é baseada em orientação e acompanhamento, não em promessas de trapaça ou resultados garantidos.
 
-## Recursos
-- Mantém os perfis de sensibilidade, HUD demonstrativo e ferramentas de organização da versão 4.0.
-- Editor HUD com grade de 5%, alinhamento, bloqueio individual, restauração do padrão e até 12 layouts nomeados.
-- Exercícios independentes de mira e reflexo com quatro níveis de dificuldade.
-- Histórico local, melhor precisão, reação média e melhor tempo de reflexo.
-- Diagnóstico distinguindo medições reais da página, estimativas do navegador e recursos indisponíveis.
-- Compatibilidade com os dados existentes (chave painelFreeFire_v2); histórico 4.1 é aditivo.
+## Arquivos
+- index.html — aplicação principal e recursos 4.1 preservados.
+- manifest.webmanifest — manifesto PWA.
+- service-worker.js — cache offline e atualização.
+- icon-192.svg e icon-512.svg — ícones.
+- README.md, CHANGELOG.md e ROADMAP.md — documentação.
 
-## Como usar
-1. Abra index.html em um navegador moderno.
-2. No editor HUD, arraste os controles demonstrativos, selecione um para travar/destravar e salve layouts nomeados.
-3. Em mira e reflexo, escolha a dificuldade e execute os exercícios.
-4. O histórico fica no armazenamento local do navegador. Exporte um backup antes de limpar os dados do navegador.
+## Recursos 5.0
+- Onboarding com aparelho, dedos, estilo e nível.
+- Gerador de sensibilidade por categoria, explicações por parâmetro, aplicação e cópia.
+- Coach com recomendações baseadas em partidas e treinos registrados e plano semanal.
+- Insights de tendências e comparações somente com amostras reais.
+- Presets HUD 2, 3, 4 e 5 dedos e editor 4.1.
+- Programas guiados integrados às tarefas e checklist.
+- PWA com manifesto, service worker e ícones externos.
+- Apresentação Premium e benchmark identificado como referência fornecida pelo proprietário.
 
-## Android
-Abra no Chrome ou navegador compatível. Os controles têm áreas de toque maiores e o editor usa Pointer Events. Para melhor persistência, mantenha os dados do site e evite navegação anônima.
+## Instalação PWA
+Requer HTTPS. Publique em GitHub Pages (Settings → Pages → Deploy from branch → main / root), abra a URL HTTPS no Chrome/Edge e use Instalar ou o menu do navegador. Service worker não funciona via file://.
 
-## Diagnóstico e privacidade
-O FPS é medido na interface deste painel, não no Free Fire. Informações de memória e núcleos são estimativas/reportes do navegador. Temperatura e RAM livre podem não ser disponibilizadas. Exercícios e resultados são locais.
+## Dados e compatibilidade
+A chave localStorage painelFreeFire_v2 foi mantida. Schema evoluído aditivamente para v6; normalização mantém partidas, sensibilidade, HUD, favoritos, rotinas, backups e histórico 4.1. Perfil, plano semanal e programas ficam no objeto premium. Dados permanecem no navegador.
+
+## Honestidade técnica
+FPS medido é da interface do painel, não do jogo. Sensibilidade é recomendação heurística, não oficial nem garantia de capa. Insights usam somente partidas e exercícios registrados. Temperatura e RAM livre podem não ser expostas. Benchmark e preços foram fornecidos pelo proprietário, não auditados.
 
 ## Segurança
-Este projeto não modifica o Free Fire, não injeta código no jogo, não contorna anti-cheat e não inclui aimbot, wallhack ou automação de partidas. O HUD é uma representação visual independente.
-
-## Compatibilidade
-A chave painelFreeFire_v2 e o schema principal versão 5 foram mantidos. Novas propriedades são opcionais e aditivas.
+Não modifica o jogo, não injeta código, não contorna anti-cheat e não inclui aimbot, wallhack, capa automática, bypass ou anti-ban.

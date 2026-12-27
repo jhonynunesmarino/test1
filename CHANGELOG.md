@@ -41,3 +41,16 @@
 - Diagnóstico: separação entre medições reais da interface, estimativas do navegador e recursos não expostos (temperatura/RAM livre). FPS do jogo não é inferido.
 - Compatibilidade: chave painelFreeFire_v2 e schema principal v5 mantidos; campos novos são aditivos.
 - Segurança: painel independente, sem integração invasiva com o jogo.
+
+
+## 5.0.0 — Premium coach & PWA
+- Onboarding por aparelho, dedos, estilo e nível com recomendação inicial.
+- Gerador heurístico de sensibilidade, explicação por parâmetro, aplicar, copiar e salvar perfil.
+- Coach semanal baseado em registros reais, com recomendações e progresso local.
+- Insights de tendências, pontos de atenção e comparações somente com amostra suficiente.
+- Presets HUD 2–5 dedos e preservação do editor 4.1.
+- Programas guiados integrados às tarefas e checklist existentes.
+- PWA com manifest.webmanifest, service-worker.js e ícones SVG externos; requer HTTPS.
+- Área Premium com benchmark do proprietário, sem alegações independentes de superioridade.
+- Compatibilidade: chave painelFreeFire_v2 mantida; schema v6 aditivo e funções 4.1 preservadas.
+- Segurança: sem modificação, injeção, bypass, aimbot, wallhack, capa automática ou anti-ban.

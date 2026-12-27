@@ -51,3 +51,25 @@
 - Testar arraste, bloqueio, snap, salvar/carregar/excluir layout e restaurar padrão.
 - Executar os quatro níveis de mira e reflexo; recarregar a página e confirmar persistência.
 - Confirmar que recursos não expostos permaneçam indisponíveis, sem valores inventados.
+
+
+## 5.0 — Premium coach & PWA (implementado)
+- [x] Onboarding e recomendação por aparelho, dedos, estilo e nível.
+- [x] Gerador de sensibilidade com explicações, aplicação e cópia.
+- [x] Coach semanal adaptativo com recomendações e progresso.
+- [x] Insights de partidas e treinos sem inventar dados.
+- [x] Presets HUD 2–5 dedos e editor existente.
+- [x] Programas guiados integrados às rotinas.
+- [x] Área Premium e benchmark informado pelo proprietário.
+- [x] Manifesto, service worker e ícones externos.
+
+## Próximos passos
+- Validar instalação, atualização e modo offline no GitHub Pages HTTPS e Android real.
+- Adicionar testes automatizados de navegação, importação/exportação e persistência móvel.
+- Calibrar heurísticas com testes consentidos; recomendações não são valores oficiais.
+- Medir qualidade por conclusão de treinos e utilidade percebida, sem alegar resultados de jogo não medidos.
+
+## Limites permanentes
+- Não prometer capa, FPS, anti-ban ou vantagens garantidas.
+- Não inferir métricas ausentes nem inventar amostras.
+- Não modificar, automatizar ou interferir no Free Fire.
