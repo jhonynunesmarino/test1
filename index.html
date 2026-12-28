@@ -4,12 +4,21 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#09090c"><meta name="description" content="FF TIGER PANEL — painel independente de organização, treino e análise."><meta name="application-name" content="FF TIGER PANEL"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="FF TIGER"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="mobile-web-app-capable" content="yes"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxOTIgMTkyIj48cmVjdCB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgcng9IjM4IiBmaWxsPSIjMTAxMDE1Ii8+PHBhdGggZD0iTTI4IDI1IDc2IDQyIDk2IDMwIDExNiA0MiAxNjQgMjUgMTUzIDg0IDE2OCAxMzAgMTMzIDE2NCA5NiAxODEgNTkgMTY0IDI0IDEzMCAzOSA4NFoiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJtNDIgNDcgMzggMTYtMTIgMzgtMjktMTZabTEwOCAwLTM4IDE2IDEyIDM4IDI5LTE2Wk02MyAxMTlsMzMgMTQgMzMtMTQtMTIgMzctMjEgMTQtMjEtMTRaIiBmaWxsPSIjZjAyYjM4Ii8+PHBhdGggZD0ibTc1IDkxIDIxIDEyIDIxLTEyLTYgMjVIODFaIiBmaWxsPSIjMTAxMDE1Ii8+PC9zdmc+"><link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxOTIgMTkyIj48cmVjdCB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgcng9IjM4IiBmaWxsPSIjMTAxMDE1Ii8+PHBhdGggZD0iTTI4IDI1IDc2IDQyIDk2IDMwIDExNiA0MiAxNjQgMjUgMTUzIDg0IDE2OCAxMzAgMTMzIDE2NCA5NiAxODEgNTkgMTY0IDI0IDEzMCAzOSA4NFoiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJtNDIgNDcgMzggMTYtMTIgMzgtMjktMTZabTEwOCAwLTM4IDE2IDEyIDM4IDI5LTE2Wk02MyAxMTlsMzMgMTQgMzMtMTQtMTIgMzctMjEgMTQtMjEtMTRaIiBmaWxsPSIjZjAyYjM4Ii8+PHBhdGggZD0ibTc1IDkxIDIxIDEyIDIxLTEyLTYgMjVIODFaIiBmaWxsPSIjMTAxMDE1Ii8+PC9zdmc+"><link rel="manifest" href="manifest.webmanifest"><title>FF TIGER PANEL 5.0 PREMIUM</title>
 <script>
-/* Boot guard: never let a failed app script leave the user on a black splash. */
+/* Boot guard: show a diagnostic overlay only when startup fails before first render. */
 (function(){
+  var bootSucceeded=false;
   function hideSplash(){
     try{var splash=document.getElementById('splash');if(splash)splash.classList.add('hide');}catch(_){}
   }
-  function showRuntimeError(){
+  function errorText(value){
+    try{
+      if(value instanceof Error)return (value.name?value.name+': ':'')+(value.message||'Erro sem mensagem');
+      if(typeof value==='string')return value;
+      if(value&&typeof value.message==='string')return value.message;
+      return String(value||'Erro sem detalhes');
+    }catch(_){return 'Erro sem detalhes';}
+  }
+  function showStartupError(detail){
     hideSplash();
     try{
       var box=document.getElementById('ffTigerRuntimeError');
@@ -21,18 +30,33 @@
         var panel=document.createElement('div');
         panel.style.cssText='max-width:420px;background:#191920;border:1px solid #73313a;border-radius:16px;padding:24px;box-shadow:0 12px 40px #0008';
         var title=document.createElement('h2');title.textContent='Não foi possível iniciar o painel';
-        var msg=document.createElement('p');msg.textContent='O navegador encontrou um problema ao carregar. Seus dados salvos não foram apagados. Recarregue a página para tentar novamente.';
+        var msg=document.createElement('p');msg.textContent='Ocorreu um erro antes da primeira renderização. Seus dados salvos não foram apagados. Recarregue a página para tentar novamente.';
+        var diagnostic=document.createElement('pre');
+        diagnostic.id='ffTigerRuntimeErrorDetail';
+        diagnostic.style.cssText='white-space:pre-wrap;overflow-wrap:anywhere;max-height:22vh;overflow:auto;text-align:left;background:#0d0d12;border-radius:8px;padding:10px;color:#ffb8bd;font-size:12px';
         var button=document.createElement('button');button.type='button';button.textContent='Recarregar painel';button.style.cssText='min-height:46px;padding:10px 18px;border:0;border-radius:10px;background:#f02b38;color:#fff;font-weight:700';
         button.addEventListener('click',function(){window.location.reload();});
-        panel.append(title,msg,button);box.appendChild(panel);document.body.appendChild(box);
+        panel.append(title,msg,diagnostic,button);box.appendChild(panel);document.body.appendChild(box);
       }
+      var detailNode=document.getElementById('ffTigerRuntimeErrorDetail');
+      if(detailNode)detailNode.textContent=errorText(detail).slice(0,1200);
       box.hidden=false;
     }catch(_){}
   }
+  function reportError(kind,detail){
+    if(bootSucceeded){try{console.warn('[FF TIGER] Erro após inicialização ('+kind+'):',detail);}catch(_){}return;}
+    showStartupError(kind+': '+errorText(detail));
+  }
+  window.__ffTigerMarkBootSucceeded=function(){bootSucceeded=true;hideSplash();};
   window.__ffTigerHideSplash=hideSplash;
   window.setTimeout(hideSplash,2500);
-  window.onerror=function(){showRuntimeError();return false;};
-  window.addEventListener('unhandledrejection',function(){showRuntimeError();});
+  window.onerror=function(message,source,lineno,colno,error){
+    reportError('JavaScript',error||message||('linha '+lineno+':'+colno));
+    return false;
+  };
+  window.addEventListener('unhandledrejection',function(event){
+    reportError('Promise rejeitada',event&&event.reason);
+  });
 })();
 </script>
 <style>
@@ -413,6 +437,6 @@ $('saveQuiz').addEventListener('click',saveQuiz);$('skipQuiz').addEventListener(
 function renderTiger(){const p=tp();if(p.device){$('quizDevice').value=p.device;$('quizFingers').value=String(p.fingers||4);$('quizStyle').value=p.style||'balanced';$('quizLevel').value=p.level||'intermediate';$('genDevice').value=p.device;$('genFingers').value=String(p.fingers||4);$('genStyle').value=p.style||'balanced';$('genLevel').value=p.level||'intermediate'}quizView();renderGen();renderCoach();renderInsights()}
 renderTiger();registerTigerPwa();if(!data.premium.onboarded)showPage('onboarding');
 window.addEventListener('resize',()=>{if($('page-dashboard').classList.contains('active')){drawChart();renderPeriodCharts()}});window.addEventListener('beforeunload',stopTimer);
-renderAll();if(window.__ffTigerHideSplash)window.__ffTigerHideSplash();else $('splash')?.classList.add('hide');if(!readLocalBackups().length)writeLocalBackup(data,'inicial');renderLocalBackups();
+renderAll();if(window.__ffTigerMarkBootSucceeded)window.__ffTigerMarkBootSucceeded();else $('splash')?.classList.add('hide');if(!readLocalBackups().length)writeLocalBackup(data,'inicial');renderLocalBackups();
 })();
 </script></body></html>
