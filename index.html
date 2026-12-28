@@ -3,6 +3,38 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#09090c"><meta name="description" content="FF TIGER PANEL — painel independente de organização, treino e análise."><meta name="application-name" content="FF TIGER PANEL"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="FF TIGER"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="mobile-web-app-capable" content="yes"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxOTIgMTkyIj48cmVjdCB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgcng9IjM4IiBmaWxsPSIjMTAxMDE1Ii8+PHBhdGggZD0iTTI4IDI1IDc2IDQyIDk2IDMwIDExNiA0MiAxNjQgMjUgMTUzIDg0IDE2OCAxMzAgMTMzIDE2NCA5NiAxODEgNTkgMTY0IDI0IDEzMCAzOSA4NFoiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJtNDIgNDcgMzggMTYtMTIgMzgtMjktMTZabTEwOCAwLTM4IDE2IDEyIDM4IDI5LTE2Wk02MyAxMTlsMzMgMTQgMzMtMTQtMTIgMzctMjEgMTQtMjEtMTRaIiBmaWxsPSIjZjAyYjM4Ii8+PHBhdGggZD0ibTc1IDkxIDIxIDEyIDIxLTEyLTYgMjVIODFaIiBmaWxsPSIjMTAxMDE1Ii8+PC9zdmc+"><link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxOTIgMTkyIj48cmVjdCB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgcng9IjM4IiBmaWxsPSIjMTAxMDE1Ii8+PHBhdGggZD0iTTI4IDI1IDc2IDQyIDk2IDMwIDExNiA0MiAxNjQgMjUgMTUzIDg0IDE2OCAxMzAgMTMzIDE2NCA5NiAxODEgNTkgMTY0IDI0IDEzMCAzOSA4NFoiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJtNDIgNDcgMzggMTYtMTIgMzgtMjktMTZabTEwOCAwLTM4IDE2IDEyIDM4IDI5LTE2Wk02MyAxMTlsMzMgMTQgMzMtMTQtMTIgMzctMjEgMTQtMjEtMTRaIiBmaWxsPSIjZjAyYjM4Ii8+PHBhdGggZD0ibTc1IDkxIDIxIDEyIDIxLTEyLTYgMjVIODFaIiBmaWxsPSIjMTAxMDE1Ii8+PC9zdmc+"><link rel="manifest" href="manifest.webmanifest"><title>FF TIGER PANEL 5.0 PREMIUM</title>
+<script>
+/* Boot guard: never let a failed app script leave the user on a black splash. */
+(function(){
+  function hideSplash(){
+    try{var splash=document.getElementById('splash');if(splash)splash.classList.add('hide');}catch(_){}
+  }
+  function showRuntimeError(){
+    hideSplash();
+    try{
+      var box=document.getElementById('ffTigerRuntimeError');
+      if(!box){
+        box=document.createElement('div');
+        box.id='ffTigerRuntimeError';
+        box.setAttribute('role','alert');
+        box.style.cssText='position:fixed;inset:0;z-index:10000;background:#09090cf2;color:#fff;display:grid;place-items:center;padding:24px;font:16px/1.5 system-ui,sans-serif;text-align:center';
+        var panel=document.createElement('div');
+        panel.style.cssText='max-width:420px;background:#191920;border:1px solid #73313a;border-radius:16px;padding:24px;box-shadow:0 12px 40px #0008';
+        var title=document.createElement('h2');title.textContent='Não foi possível iniciar o painel';
+        var msg=document.createElement('p');msg.textContent='O navegador encontrou um problema ao carregar. Seus dados salvos não foram apagados. Recarregue a página para tentar novamente.';
+        var button=document.createElement('button');button.type='button';button.textContent='Recarregar painel';button.style.cssText='min-height:46px;padding:10px 18px;border:0;border-radius:10px;background:#f02b38;color:#fff;font-weight:700';
+        button.addEventListener('click',function(){window.location.reload();});
+        panel.append(title,msg,button);box.appendChild(panel);document.body.appendChild(box);
+      }
+      box.hidden=false;
+    }catch(_){}
+  }
+  window.__ffTigerHideSplash=hideSplash;
+  window.setTimeout(hideSplash,2500);
+  window.onerror=function(){showRuntimeError();return false;};
+  window.addEventListener('unhandledrejection',function(){showRuntimeError();});
+})();
+</script>
 <style>
 :root{color-scheme:dark;--bg:#09090c;--surface:#111116;--surface2:#191920;--line:#303039;--text:#f5f5f7;--muted:#a3a3ad;--red:#f02b38;--red2:#ff5963;--white:#fff;--glow:0 0 24px #f02b3833;--radius:17px}
 body.light{--bg:#f0eff1;--surface:#fff;--surface2:#f6f4f5;--line:#d3cbd0;--text:#191418;--muted:#625960;background:linear-gradient(145deg,#f7f4f5,#e8e2e5)}body.light .top,body.light .sidebar,body.light .panel{background:linear-gradient(145deg,#fff,#f5f1f3);border-color:#d7cbd0}body.light .stat,body.light .device-item,body.light .check,body.light .field input,body.light .field select,body.light .field textarea{background:#fff;color:#211b20;border-color:#d5cbd0}body.light .stat strong,body.light .device-item b{color:#211b20}body.light .hud-stage{background:radial-gradient(ellipse at center,#e6dfe3,#fff)}body.light .aim-zone{background:radial-gradient(circle at center,#e9e3e7,#fff)}body.light .btn{color:#211b20;background:linear-gradient(145deg,#fff,#eee8eb)}body.light .nav button{color:#554b51}body.light .nav button.active{color:#211b20}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -20%,#52121966,transparent 42%),linear-gradient(145deg,#09090c,#101015 55%,#09090c);color:var(--text);font:15px/1.55 Inter,system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
@@ -72,7 +104,7 @@ canvas#moveCanvas{width:100%;height:250px;background:#0a0a0f;border:1px solid va
 
 <script>
 (()=>{'use strict';
-const KEY='painelFreeFire_v2', $=id=>document.getElementById(id), today=()=>{const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')}, uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+const KEY='painelFreeFire_v2', $=id=>document.getElementById(id), storageGet=(key,fallback='')=>{try{return window.localStorage.getItem(key)??fallback}catch(e){console.warn('Armazenamento local indisponível',e);return fallback}}, storageSet=(key,value)=>{try{window.localStorage.setItem(key,value);return true}catch(e){console.warn('Não foi possível gravar no armazenamento local',e);return false}}, today=()=>{const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')}, uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
 const defaults=()=>({version:5,sensitivityProfiles:[],sensitivity:{geral:90,redDot:85,scope2x:80,scope4x:75,awm:40,olhadinha:70,dpi:500},hud:{fireSize:50,firePosition:'Superior direito',playStyle:'Equilibrado',notes:''},goals:{kills:50,matches:10,damage:10000,top:50,week:''},dailyGoals:{kills:5,matches:2,damage:1500,top:50},favorites:{character:'',characterNotes:'',pet:'',petNotes:''},reminder:{enabled:false,time:'18:00',days:[1,2,3,4,5,6,0],lastShown:'',snoozedUntil:0},theme:'dark',matches:[],checklist:{date:today(),items:[false,false,false,false,false]},training:{lastDuration:15,totalSessions:0,totalSeconds:0,routines:[{id:'default-focus',name:'Precisão e movimentação',tasks:['Aquecimento de mira','Precisão com Red Dot','Controle de recuo e movimentação']},{id:'default-review',name:'Treino completo',tasks:['Aquecimento de mira','Treino de puxada de capa','Precisão com Red Dot','Controle de recuo e movimentação','Revisão das partidas anteriores']}],sessions:[],activeTasks:null}});
 function clamp(v,min,max,fb=0){let n=Number(v);return Number.isFinite(n)?Math.min(max,Math.max(min,n)):fb}
 function normalize(o){const d=defaults();if(!o||typeof o!=='object')return d;const n={...d,...o};n.version=6;n.premium={...(o.premium||{}),onboarded:!!o.premium?.onboarded,profile:{...(o.premium?.profile||{})},coachWeek:o.premium?.coachWeek||'',coachDone:Array.isArray(o.premium?.coachDone)?o.premium.coachDone:[],programProgress:o.premium?.programProgress&&typeof o.premium.programProgress==='object'?o.premium.programProgress:{}};n.trainingResults=Array.isArray(o.trainingResults)?o.trainingResults.filter(x=>x&&typeof x==='object'&&['mira','reflexo'].includes(x.type)).slice(0,100):[];n.sensitivityProfiles=Array.isArray(o.sensitivityProfiles)?o.sensitivityProfiles.filter(p=>p&&typeof p==='object'&&typeof p.name==='string').map(p=>({id:String(p.id||uid()),name:p.name.slice(0,40),values:{...d.sensitivity,...(p.values||{})}})).slice(0,20):[];n.sensitivity={...d.sensitivity,...(o.sensitivity||{})};n.hud={...d.hud,...(o.hud||{})};n.goals={...d.goals,...(o.goals||{})};n.dailyGoals={...d.dailyGoals,...(o.dailyGoals||{})};n.favorites={...d.favorites,...(o.favorites||{})};n.reminder={...d.reminder,...(o.reminder||{})};n.theme=o.theme==='light'?'light':'dark';n.matches=Array.isArray(o.matches)?o.matches.filter(x=>x&&typeof x==='object').map(m=>({id:String(m.id||uid()),date:String(m.date||new Date().toISOString()),kills:clamp(m.kills,0,100),damage:clamp(m.damage,0,100000),mode:['BR','Contra Squad','Lone Wolf'].includes(m.mode)?m.mode:'BR',result:['Top 1','Top 2–5','Top 6–10','Fora do Top 10'].includes(m.result)?m.result:'Fora do Top 10'})):[];n.checklist=o.checklist?.date===today()?{date:today(),items:Array.from({length:(Array.isArray(o.training?.activeTasks)&&o.training.activeTasks.length?o.training.activeTasks.length:5)},(_,i)=>!!o.checklist.items?.[i])}:{date:today(),items:[false,false,false,false,false]};n.training={...d.training,...(o.training||{})};
@@ -99,7 +131,7 @@ function writeLocalBackup(snapshot,reason='automático'){
   const payload=JSON.stringify(snapshot),list=readLocalBackups();
   if(list.length&&list[0].payload===payload)return false;
   list.unshift({id:uid(),createdAt:new Date().toISOString(),reason,payload,bytes:new Blob([payload]).size});
-  localStorage.setItem(BACKUP_KEY,JSON.stringify(list.slice(0,MAX_LOCAL_BACKUPS)));
+  if(!storageSet(BACKUP_KEY,JSON.stringify(list.slice(0,MAX_LOCAL_BACKUPS))))return false;
   return true;
  }catch(e){console.warn('Backup local indisponível',e);return false}
  finally{backupWriteLock=false}
@@ -256,14 +288,14 @@ document.querySelectorAll('.nav button').forEach((b,i,all)=>b.addEventListener('
 }));
 
 function storageInfo(){
- const raw=localStorage.getItem(KEY)||'',bytes=new Blob([raw]).size;
+ const raw=storageGet(KEY,''),bytes=new Blob([raw]).size;
  $('storageInfo').textContent=`Chave compatível: ${KEY} • ${bytes.toLocaleString('pt-BR')} bytes • ${data.matches.length} partidas • ${readLocalBackups().length}/${MAX_LOCAL_BACKUPS} backups locais.`;
  updateDataHealth();
 }
 function lastExportDate(){try{return JSON.parse(localStorage.getItem(HEALTH_KEY)||'{}').lastExportAt||null}catch(e){return null}}
 function updateDataHealth(){
  const el=$('dataHealth');if(!el)return;
- const raw=localStorage.getItem(KEY)||'',bytes=new Blob([raw]).size,stamp=lastExportDate(),age=stamp?Math.floor((Date.now()-new Date(stamp).getTime())/86400000):null;
+ const raw=storageGet(KEY,''),bytes=new Blob([raw]).size,stamp=lastExportDate(),age=stamp?Math.floor((Date.now()-new Date(stamp).getTime())/86400000):null;
  const flags=[];
  if(bytes>750000)flags.push('Os dados locais estão grandes ('+(bytes/1024).toFixed(0)+' KB). Exporte um JSON e mantenha cópias fora do navegador.');
  if(!stamp)flags.push('Ainda não há registro de backup JSON exportado. Faça uma exportação para guardar uma cópia fora do navegador.');
@@ -351,9 +383,9 @@ $('aimStop').addEventListener('click',stopAim);
 let reflexState='idle',reflexTimer=null,reflexGo=0,reflexDifficulty='normal';
 $('reflexStart').addEventListener('click',()=>{clearTimeout(reflexTimer);reflexDifficulty=$('reflexDifficulty').value||'normal';reflexState='wait';$('reflexPad').style.background='#64121c';$('reflexPad').textContent='AGUARDE...';$('reflexResult').textContent='Não clique ainda.';const [min,max]=difficultySettings[reflexDifficulty].delay;reflexTimer=setTimeout(()=>{reflexState='go';reflexGo=performance.now();$('reflexPad').style.background='#126b3b';$('reflexPad').textContent='CLIQUE AGORA';playTone(880)},min+Math.random()*(max-min))});
 $('reflexHit').addEventListener('click',()=>{if(reflexState==='go'){const ms=Math.round(performance.now()-reflexGo);$('reflexResult').textContent='Tempo de reação: '+ms+' ms';$('reflexPad').textContent='ACERTOU';playTone(700);recordTraining({type:'reflexo',difficulty:reflexDifficulty,ms})}else if(reflexState==='wait'){ $('reflexResult').textContent='Antecipação! Aguarde o sinal verde.';clearTimeout(reflexTimer);$('reflexPad').textContent='FALHOU'}else $('reflexResult').textContent='Inicie um teste primeiro.';reflexState='idle'});
-$('clearTrainingHistory').addEventListener('click',()=>{if(!confirm('Apagar todo o histórico de mira e reflexo deste navegador?'))return;data.trainingResults=[];save();renderTrainingHistory();toast('Histórico apagado.')});renderTrainingHistory();const moveCanvas=$('moveCanvas'),moveCtx=moveCanvas.getContext('2d');let mover={x:450,y:125};
-function drawMover(){const w=moveCanvas.width,h=moveCanvas.height;moveCtx.clearRect(0,0,w,h);moveCtx.strokeStyle='#33333c';moveCtx.lineWidth=1;for(let x=0;x<w;x+=45){moveCtx.beginPath();moveCtx.moveTo(x,0);moveCtx.lineTo(x,h);moveCtx.stroke()}for(let y=0;y<h;y+=45){moveCtx.beginPath();moveCtx.moveTo(0,y);moveCtx.lineTo(w,y);moveCtx.stroke()}moveCtx.fillStyle='#f02b38';moveCtx.shadowColor='#ff3b4a';moveCtx.shadowBlur=18;moveCtx.beginPath();moveCtx.arc(mover.x,mover.y,13,0,Math.PI*2);moveCtx.fill();moveCtx.shadowBlur=0;moveCtx.strokeStyle='#fff';moveCtx.beginPath();moveCtx.arc(mover.x,mover.y,21,0,Math.PI*2);moveCtx.stroke()}
-function movePlayer(dir){const step=16;if(dir==='up')mover.y-=step;if(dir==='down')mover.y+=step;if(dir==='left')mover.x-=step;if(dir==='right')mover.x+=step;mover.x=Math.max(22,Math.min(moveCanvas.width-22,mover.x));mover.y=Math.max(22,Math.min(moveCanvas.height-22,mover.y));drawMover()}
+$('clearTrainingHistory').addEventListener('click',()=>{if(!confirm('Apagar todo o histórico de mira e reflexo deste navegador?'))return;data.trainingResults=[];save();renderTrainingHistory();toast('Histórico apagado.')});renderTrainingHistory();const moveCanvas=$('moveCanvas'),moveCtx=moveCanvas?.getContext?.('2d');let mover={x:450,y:125};
+function drawMover(){if(!moveCanvas||!moveCtx)return;const w=moveCanvas.width,h=moveCanvas.height;moveCtx.clearRect(0,0,w,h);moveCtx.strokeStyle='#33333c';moveCtx.lineWidth=1;for(let x=0;x<w;x+=45){moveCtx.beginPath();moveCtx.moveTo(x,0);moveCtx.lineTo(x,h);moveCtx.stroke()}for(let y=0;y<h;y+=45){moveCtx.beginPath();moveCtx.moveTo(0,y);moveCtx.lineTo(w,y);moveCtx.stroke()}moveCtx.fillStyle='#f02b38';moveCtx.shadowColor='#ff3b4a';moveCtx.shadowBlur=18;moveCtx.beginPath();moveCtx.arc(mover.x,mover.y,13,0,Math.PI*2);moveCtx.fill();moveCtx.shadowBlur=0;moveCtx.strokeStyle='#fff';moveCtx.beginPath();moveCtx.arc(mover.x,mover.y,21,0,Math.PI*2);moveCtx.stroke()}
+function movePlayer(dir){if(!moveCanvas||!moveCtx)return;const step=16;if(dir==='up')mover.y-=step;if(dir==='down')mover.y+=step;if(dir==='left')mover.x-=step;if(dir==='right')mover.x+=step;mover.x=Math.max(22,Math.min(moveCanvas.width-22,mover.x));mover.y=Math.max(22,Math.min(moveCanvas.height-22,mover.y));drawMover()}
 document.querySelectorAll('[data-move]').forEach(b=>b.addEventListener('click',()=>movePlayer(b.dataset.move)));
 $('moveReset').addEventListener('click',()=>{mover={x:moveCanvas.width/2,y:moveCanvas.height/2};drawMover()});
 window.addEventListener('keydown',e=>{if(['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName))return;const k={ArrowUp:'up',w:'up',ArrowDown:'down',s:'down',ArrowLeft:'left',a:'left',ArrowRight:'right',d:'right'}[e.key];if(k){e.preventDefault();movePlayer(k)}});
@@ -381,6 +413,6 @@ $('saveQuiz').addEventListener('click',saveQuiz);$('skipQuiz').addEventListener(
 function renderTiger(){const p=tp();if(p.device){$('quizDevice').value=p.device;$('quizFingers').value=String(p.fingers||4);$('quizStyle').value=p.style||'balanced';$('quizLevel').value=p.level||'intermediate';$('genDevice').value=p.device;$('genFingers').value=String(p.fingers||4);$('genStyle').value=p.style||'balanced';$('genLevel').value=p.level||'intermediate'}quizView();renderGen();renderCoach();renderInsights()}
 renderTiger();registerTigerPwa();if(!data.premium.onboarded)showPage('onboarding');
 window.addEventListener('resize',()=>{if($('page-dashboard').classList.contains('active')){drawChart();renderPeriodCharts()}});window.addEventListener('beforeunload',stopTimer);
-renderAll();setTimeout(()=>$('splash')?.classList.add('hide'),420);if(!readLocalBackups().length)writeLocalBackup(data,'inicial');renderLocalBackups();
+renderAll();if(window.__ffTigerHideSplash)window.__ffTigerHideSplash();else $('splash')?.classList.add('hide');if(!readLocalBackups().length)writeLocalBackup(data,'inicial');renderLocalBackups();
 })();
 </script></body></html>
